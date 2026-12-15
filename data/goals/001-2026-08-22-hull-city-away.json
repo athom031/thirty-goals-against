@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "goal": {
+    "goalId": "goal-001",
+    "matchId": "2026-08-22-hull-city-away",
+    "playType": "corner",
+    "clip": {
+      "sourceId": "nbc-highlights",
+      "youtubeVideoId": "NR74IpnbJNk",
+      "startSeconds": 212,
+      "endSeconds": 244,
+      "reviewedReplayEndSeconds": 288,
+      "footageReviewed": true
+    },
+    "phases": [
+      {
+        "id": "goal-001-hull-corner",
+        "teamInPossessionId": "hull-city",
+        "startType": "corner",
+        "events": [
+          {
+            "id": "goal-001-event-01",
+            "type": "corner_kick",
+            "actorId": "regan-slater",
+            "observation": "Slater delivers the corner.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 244
+              },
+              {
+                "sourceId": "nbc-match-recap",
+                "locator": "Opening-goal paragraph"
+              }
+            ]
+          },
+          {
+            "id": "goal-001-event-02",
+            "type": "header",
+            "actorId": "john-egan",
+            "pitchZone": "united_penalty_area",
+            "observation": "Egan gets first to the delivery near the front post and flicks it toward the back post.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 244
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "17′ goal entry"
+              }
+            ]
+          },
+          {
+            "id": "goal-001-event-03",
+            "type": "deflection",
+            "actorId": "matt-crooks",
+            "pitchZone": "united_penalty_area",
+            "observation": "Crooks gets a slight touch while contesting the ball with Mazraoui. The ball continues to McBurnie.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 244
+              }
+            ]
+          },
+          {
+            "id": "goal-001-event-04",
+            "type": "shot",
+            "actorId": "oli-mcburnie",
+            "pitchZone": "united_penalty_area",
+            "outcome": "saved",
+            "observation": "McBurnie follows the ball to the back post and shoots with his right foot.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 244
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "17′ goal entry"
+              }
+            ]
+          },
+          {
+            "id": "goal-001-event-05",
+            "type": "save",
+            "actorId": "senne-lammens",
+            "pitchZone": "united_six_yard_box",
+            "observation": "Lammens palms McBurnie's shot onto the post to his left.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 244
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "17′ goal entry"
+              }
+            ]
+          },
+          {
+            "id": "goal-001-event-06",
+            "type": "rebound",
+            "pitchZone": "united_six_yard_box",
+            "observation": "The ball comes back off the post into Ajayi's path.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 244
+              }
+            ]
+          },
+          {
+            "id": "goal-001-event-07",
+            "type": "shot",
+            "actorId": "semi-ajayi",
+            "pitchZone": "united_six_yard_box",
+            "outcome": "goal",
+            "observation": "Ajayi finishes from a few yards out while Lammens is still down after the save.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 244
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "17′ goal entry"
+              }
+            ]
+          }
+        ],
+        "offBallObservations": [
+          {
+            "id": "goal-001-observation-01",
+            "type": "run",
+            "playerId": "john-egan",
+            "relatedPlayerIds": [
+              "luke-shaw",
+              "patrick-dorgu"
+            ],
+            "observation": "Egan starts between Shaw and Dorgu and moves between them to reach the delivery first.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 288
+              }
+            ]
+          },
+          {
+            "id": "goal-001-observation-02",
+            "type": "marking",
+            "playerId": "nobel-mendy",
+            "relatedPlayerIds": [
+              "bryan-mbeumo",
+              "andrey-santos"
+            ],
+            "observation": "Mbeumo and Santos are alongside Mendy at the front post as the corner comes in.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 288
+              }
+            ]
+          },
+          {
+            "id": "goal-001-observation-03",
+            "type": "marking",
+            "playerId": "semi-ajayi",
+            "relatedPlayerIds": [
+              "harry-maguire",
+              "noussair-mazraoui"
+            ],
+            "observation": "Maguire and Mazraoui are with Ajayi at the far post as the corner comes in.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 288
+              }
+            ]
+          },
+          {
+            "id": "goal-001-observation-04",
+            "type": "marking",
+            "playerId": "matt-crooks",
+            "relatedPlayerIds": [
+              "youri-tielemans"
+            ],
+            "observation": "Tielemans is with Crooks at the start of the corner.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 288
+              }
+            ]
+          },
+          {
+            "id": "goal-001-observation-05",
+            "type": "separation",
+            "playerId": "oli-mcburnie",
+            "relatedPlayerIds": [
+              "ayden-heaven"
+            ],
+            "observation": "McBurnie follows the redirected ball and separates from Heaven before shooting.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 288
+              }
+            ]
+          },
+          {
+            "id": "goal-001-observation-06",
+            "type": "separation",
+            "playerId": "semi-ajayi",
+            "relatedPlayerIds": [
+              "harry-maguire",
+              "noussair-mazraoui"
+            ],
+            "observation": "Ajayi gets free of Maguire and Mazraoui and is clear to meet the rebound.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 288
+              }
+            ]
+          },
+          {
+            "id": "goal-001-observation-07",
+            "type": "movement",
+            "playerId": "harry-maguire",
+            "relatedPlayerIds": [
+              "noussair-mazraoui"
+            ],
+            "observation": "As the ball comes off the post, Maguire moves toward Mazraoui and appears to grab him.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 212,
+                "endSeconds": 288
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "interpretations": [
+      {
+        "id": "goal-001-back-post",
+        "assessment": "Egan's flick takes the delivery through to the back post, where McBurnie gets free of Heaven to shoot.",
+        "evidenceIds": [
+          "goal-001-observation-01",
+          "goal-001-event-02",
+          "goal-001-event-03",
+          "goal-001-observation-05",
+          "goal-001-event-04"
+        ]
+      },
+      {
+        "id": "goal-001-rebound-cover",
+        "assessment": "Maguire and Mazraoui appear to follow the ball as Ajayi separates from them. After Lammens's save, Ajayi has a clear finish from the rebound.",
+        "evidenceIds": [
+          "goal-001-observation-03",
+          "goal-001-observation-06",
+          "goal-001-observation-07",
+          "goal-001-event-05",
+          "goal-001-event-06",
+          "goal-001-event-07"
+        ],
+        "evidenceGap": "The footage review leaves the defenders' assigned responsibilities and Maguire's intent unknown."
+      }
+    ],
+    "sourceDisagreements": [
+      {
+        "subject": "corner_taker",
+        "resolvedPlayerId": "regan-slater",
+        "resolution": "Alex identified Slater in the NBC footage. NBC's recap agrees. The Guardian attributes the delivery to Ryan Giles.",
+        "sourceRefs": [
+          {
+            "sourceId": "nbc-highlights",
+            "startSeconds": 212,
+            "endSeconds": 244
+          },
+          {
+            "sourceId": "nbc-match-recap",
+            "locator": "Opening-goal paragraph"
+          },
+          {
+            "sourceId": "guardian-match-report",
+            "locator": "Paragraph describing the opening goal"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "nbc-highlights",
+      "publisher": "NBC Sports",
+      "url": "https://www.youtube.com/watch?v=NR74IpnbJNk"
+    },
+    {
+      "id": "nbc-live",
+      "publisher": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/premier-league-live-updates-score-goals-highlights-stats-stream-tv-2026-august-22"
+    },
+    {
+      "id": "nbc-match-recap",
+      "publisher": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/news/manchester-united-shocked-by-newly-promoted-hull-city-on-opening-day"
+    },
+    {
+      "id": "guardian-match-report",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/aug/22/hull-manchester-united-premier-league-match-report"
+    }
+  ]
+}

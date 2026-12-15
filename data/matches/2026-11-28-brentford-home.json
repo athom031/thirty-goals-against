@@ -247,8 +247,7 @@
       },
       "evidence": [
         {
-          "sourceId": "google-match-timeline",
-          "reviewedBy": "Alan"
+          "sourceId": "google-match-timeline"
         },
         {
           "sourceId": "tnt-live-commentary",

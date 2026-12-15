@@ -1,0 +1,1241 @@
+{
+  "schemaVersion": 1,
+  "scope": "Opposition player identities for the first 14 Premier League matches of 2026-27. Match lineups establish participation, and profiles are enriched where separately sourced.",
+  "sources": [
+    {
+      "id": "newcastle-squad",
+      "publisher": "Newcastle United",
+      "url": "https://www.newcastleunited.com/en/teams/mens-team"
+    },
+    {
+      "id": "sky-newcastle-lineup",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/teams/559572"
+    },
+    {
+      "id": "sky-hull-lineup",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/hull-city-vs-manchester-united/teams/559447"
+    }
+  ],
+  "players": [
+    {
+      "id": "abdoul-ouattara",
+      "name": "Abdoul Ouattara",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "abdul-fatawu",
+      "name": "Abdul Fatawu",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "adam-smith",
+      "name": "Adam Smith",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "adrien-truffert",
+      "name": "Adrien Truffert",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "ainsley-maitland-niles",
+      "name": "Ainsley Maitland-Niles",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "aladji-bamba",
+      "name": "Aladji Bamba",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "alex-iwobi",
+      "name": "Alex Iwobi",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "alexander-isak",
+      "name": "Alexander Isak",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "alexis-mac-allister",
+      "name": "Alexis Mac Allister",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "alisson-becker",
+      "name": "Alisson Becker",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "alysson",
+      "name": "Alysson",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "amar-dedic",
+      "name": "Amar Dedić",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "amine-adli",
+      "name": "Amine Adli",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "anthony-elanga",
+      "name": "Anthony Elanga",
+      "listedNationality": "Sweden",
+      "listedPosition": "forward",
+      "profileSourceId": "newcastle-squad",
+      "appearances": [
+        {
+          "matchId": "2026-12-02-newcastle-away",
+          "teamId": "newcastle-united",
+          "shirtNumber": 19,
+          "sourceId": "sky-newcastle-lineup"
+        }
+      ]
+    },
+    {
+      "id": "antoine-semenyo",
+      "name": "Antoine Semenyo",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "anton-stach",
+      "name": "Anton Stach",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "antonee-robinson",
+      "name": "Antonee Robinson",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "antonin-kinsky",
+      "name": "Antonín Kinský",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "antonio-silva",
+      "name": "António Silva",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "ao-tanaka",
+      "name": "Ao Tanaka",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "archie-gray",
+      "name": "Archie Gray",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "bafode-diakite",
+      "name": "Bafodé Diakité",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "ben-gannon-doak",
+      "name": "Ben Gannon-Doak",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "bernd-leno",
+      "name": "Bernd Leno",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "bobby-thomas",
+      "name": "Bobby Thomas",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "boubacar-kamara",
+      "name": "Boubacar Kamara",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "bradley-barcola",
+      "name": "Bradley Barcola",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "brandon-thomas-asante",
+      "name": "Brandon Thomas-Asante",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "brennan-johnson",
+      "name": "Brennan Johnson",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "brian-madjo",
+      "name": "Brian Madjo",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "callum-wilson",
+      "name": "Callum Wilson",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "calvin-bassey",
+      "name": "Calvin Bassey",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "caoimhin-kelleher",
+      "name": "Caoimhin Kelleher",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "carl-rushworth",
+      "name": "Carl Rushworth",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "cesar-palacios",
+      "name": "César Palacios",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "chuba-akpom",
+      "name": "Chuba Akpom",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "cody-drameh",
+      "name": "Cody Drameh",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 18,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "cole-palmer",
+      "name": "Cole Palmer",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "conor-gallagher",
+      "name": "Conor Gallagher",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "daizen-maeda",
+      "name": "Daizen Maeda",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "dan-burn",
+      "name": "Dan Burn",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "dango-ouattara",
+      "name": "Dango Ouattara",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "danny-welbeck",
+      "name": "Danny Welbeck",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "dara-o-shea",
+      "name": "Dara O'Shea",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "darnell-furlong",
+      "name": "Darnell Furlong",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "david-affengruber",
+      "name": "David Affengruber",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "destiny-udogie",
+      "name": "Destiny Udogie",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "djor-e-petrovic",
+      "name": "Djorđe Petrović",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "dominic-calvert-lewin",
+      "name": "Dominic Calvert-Lewin",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "dominic-solanke",
+      "name": "Dominic Solanke",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "dominik-szoboszlai",
+      "name": "Dominik Szoboszlai",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "el-hadji-malick-diouf",
+      "name": "El Hadji Malick Diouf",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "eli-kroupi",
+      "name": "Eli Kroupi",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "elliot-stroud",
+      "name": "Elliot Stroud",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 21,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "elliott-anderson",
+      "name": "Elliott Anderson",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "emersonn",
+      "name": "Emersonn",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "enzo-fernandez",
+      "name": "Enzo Fernández",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "ephron-mason-clark",
+      "name": "Ephron Mason-Clark",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "erling-haaland",
+      "name": "Erling Haaland",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "estevao",
+      "name": "Estêvão",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "ethan-ampadu",
+      "name": "Ethan Ampadu",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "ethan-pinnock",
+      "name": "Ethan Pinnock",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "evanilson",
+      "name": "Evanilson",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "exequiel-palacios",
+      "name": "Exequiel Palacios",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "fabio-carvalho",
+      "name": "Fábio Carvalho",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "florian-wirtz",
+      "name": "Florian Wirtz",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "gabriel-gudmundsson",
+      "name": "Gabriel Gudmundsson",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "george-hemmings",
+      "name": "George Hemmings",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "geovany-quenda",
+      "name": "Geovany Quenda",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "gianluigi-donnarumma",
+      "name": "Gianluigi Donnarumma",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "gonzalo-garcia",
+      "name": "Gonzalo García",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "gustavo-hamer",
+      "name": "Gustavo Hamer",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "harrison-armstrong",
+      "name": "Harrison Armstrong",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "harvey-barnes",
+      "name": "Harvey Barnes",
+      "listedNationality": "England",
+      "listedPosition": "forward",
+      "profileSourceId": "newcastle-squad",
+      "appearances": [
+        {
+          "matchId": "2026-12-02-newcastle-away",
+          "teamId": "newcastle-united",
+          "shirtNumber": 11,
+          "sourceId": "sky-newcastle-lineup"
+        }
+      ]
+    },
+    {
+      "id": "hayden-hackney",
+      "name": "Hayden Hackney",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "hugo-larsson",
+      "name": "Hugo Larsson",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "ian-maatsen",
+      "name": "Ian Maatsen",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "ibrahim-mbaye",
+      "name": "Ibrahim Mbaye",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "iliman-n-diaye",
+      "name": "Iliman N'Diaye",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "issa-diop",
+      "name": "Issa Diop",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "jack-grealish",
+      "name": "Jack Grealish",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "jack-rudoni",
+      "name": "Jack Rudoni",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "jacob-greaves",
+      "name": "Jacob Greaves",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "jacob-murphy",
+      "name": "Jacob Murphy",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "jacob-ramsey",
+      "name": "Jacob Ramsey",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "jaidon-anthony",
+      "name": "Jaidon Anthony",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "james-garner",
+      "name": "James Garner",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "james-hill",
+      "name": "James Hill",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "james-justin",
+      "name": "James Justin",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "james-maddison",
+      "name": "James Maddison",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "james-tarkowski",
+      "name": "James Tarkowski",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "james-trafford",
+      "name": "James Trafford",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "jan-paul-van-hecke",
+      "name": "Jan Paul Van Hecke",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "jarrad-branthwaite",
+      "name": "Jarrad Branthwaite",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "jay-dasilva",
+      "name": "Jay Dasilva",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "jayden-bogle",
+      "name": "Jayden Bogle",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "jeremie-frimpong",
+      "name": "Jeremie Frimpong",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "jeremy-jacquet",
+      "name": "Jérémy Jacquet",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "joachim-andersen",
+      "name": "Joachim Andersen",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "joao-gomes",
+      "name": "João Gomes",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "joe-gomez",
+      "name": "Joe Gomez",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "joe-willock",
+      "name": "Joe Willock",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "johan-manzambi",
+      "name": "Johan Manzambi",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "john-egan",
+      "name": "John Egan",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 15,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "john-mcginn",
+      "name": "John McGinn",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "jordan-pickford",
+      "name": "Jordan Pickford",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "josh-acheampong",
+      "name": "Josh Acheampong",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "josh-king",
+      "name": "Josh King",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "josko-gvardiol",
+      "name": "Joško Gvardiol",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "julio-enciso",
+      "name": "Julio Enciso",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "justin-kluivert",
+      "name": "Justin Kluivert",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "kasey-mcateer",
+      "name": "Kasey McAteer",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "keane-lewis-potter",
+      "name": "Keane Lewis-Potter",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "kevin",
+      "name": "Kevin",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "kevin-schade",
+      "name": "Kevin Schade",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "kiernan-dewsbury-hall",
+      "name": "Kiernan Dewsbury-Hall",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "kjell-scherpen",
+      "name": "Kjell Scherpen",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "kostas-tzolakis",
+      "name": "Kostas Tzolakis",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 19,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "kristoffer-ajer",
+      "name": "Kristoffer Ajer",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "leif-davis",
+      "name": "Leif Davis",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "leon-goretzka",
+      "name": "Leon Goretzka",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "levi-colwill",
+      "name": "Levi Colwill",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "lewie-coyle",
+      "name": "Lewie Coyle",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 2,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "lewis-cook",
+      "name": "Lewis Cook",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "lewis-hall",
+      "name": "Lewis Hall",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "lewis-koumas",
+      "name": "Lewis Koumas",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "lewis-miley",
+      "name": "Lewis Miley",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "liam-millar",
+      "name": "Liam Millar",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 7,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "lucas-bergvall",
+      "name": "Lucas Bergvall",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "lucas-herrington",
+      "name": "Lucas Herrington",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 22,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "lukas-hornicek",
+      "name": "Lukáš Horníček",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "lukas-nmecha",
+      "name": "Lukas Nmecha",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "malick-thiaw",
+      "name": "Malick Thiaw",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "malo-gusto",
+      "name": "Malo Gusto",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "mamadou-sangare",
+      "name": "Mamadou Sangaré",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "marc-guehi",
+      "name": "Marc Guéhi",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "marcelino-nunez",
+      "name": "Marcelino Núñez",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "marco-palestra",
+      "name": "Marco Palestra",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "marcos-senesi",
+      "name": "Marcos Senesi",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "marcus-tavernier",
+      "name": "Marcus Tavernier",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "mateus-fernandes",
+      "name": "Mateus Fernandes",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "matheus-nunes",
+      "name": "Matheus Nunes",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "mathias-jensen",
+      "name": "Mathias Jensen",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "matt-crooks",
+      "name": "Matt Crooks",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 25,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "matt-grimes",
+      "name": "Matt Grimes",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "matt-targett",
+      "name": "Matt Targett",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 23,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "merlin-rohl",
+      "name": "Merlin Röhl",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "michael-kayode",
+      "name": "Michael Kayode",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "micky-van-de-ven",
+      "name": "Micky van de Ven",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "mike-penders",
+      "name": "Mike Penders",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "mikkel-damsgaard",
+      "name": "Mikkel Damsgaard",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "milan-van-ewijk",
+      "name": "Milan van Ewijk",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "milos-kerkez",
+      "name": "Miloš Kerkez",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "mohamed-belloumi",
+      "name": "Mohamed Belloumi",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 10,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "mohammed-kudus",
+      "name": "Mohammed Kudus",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "moises-caicedo",
+      "name": "Moisés Caicedo",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "morgan-rogers",
+      "name": "Morgan Rogers",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "nico-elvedi",
+      "name": "Nico Elvedi",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "nico-gonzalez",
+      "name": "Nico González",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "nico-o-reilly",
+      "name": "Nico O'Reilly",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "nicolas-jackson",
+      "name": "Nicolas Jackson",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "noah-okafor",
+      "name": "Noah Okafor",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "nobel-mendy",
+      "name": "Nobel Mendy",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 32,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "oli-mcburnie",
+      "name": "Oli McBurnie",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 9,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "omar-marmoush",
+      "name": "Omar Marmoush",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "oscar-bobb",
+      "name": "Oscar Bobb",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "paddy-mcnair",
+      "name": "Paddy McNair",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 17,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "pau-torres",
+      "name": "Pau Torres",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "pedro-neto",
+      "name": "Pedro Neto",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "pep-chavarria",
+      "name": "Pep Chavarría",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "rayan",
+      "name": "Rayan",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "rayan-cherki",
+      "name": "Rayan Cherki",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "regan-slater",
+      "name": "Regan Slater",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 27,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "rio-ngumoha",
+      "name": "Rio Ngumoha",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "rodrigo-bentancur",
+      "name": "Rodrigo Bentancur",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "rodrigo-muniz",
+      "name": "Rodrigo Muniz",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "romeo-lavia",
+      "name": "Roméo Lavia",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "ronald-araujo",
+      "name": "Ronald Araújo",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "ross-barkley",
+      "name": "Ross Barkley",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "ruben-dias",
+      "name": "Rúben Dias",
+      "identityMatchId": "2026-09-13-manchester-city-home"
+    },
+    {
+      "id": "ryan-christie",
+      "name": "Ryan Christie",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "ryan-giles",
+      "name": "Ryan Giles",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 3,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "sander-berge",
+      "name": "Sander Berge",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "sandro-tonali",
+      "name": "Sandro Tonali",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "sasa-lukic",
+      "name": "Saša Lukić",
+      "identityMatchId": "2026-08-30-ipswich-town-home"
+    },
+    {
+      "id": "savio",
+      "name": "Sávio",
+      "identityMatchId": "2026-10-10-tottenham-hotspur-home"
+    },
+    {
+      "id": "sean-longstaff",
+      "name": "Sean Longstaff",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "semi-ajayi",
+      "name": "Semi Ajayi",
+      "identityMatchId": "2026-08-22-hull-city-away",
+      "appearances": [
+        {
+          "matchId": "2026-08-22-hull-city-away",
+          "teamId": "hull-city",
+          "shirtNumber": 6,
+          "sourceId": "sky-hull-lineup"
+        }
+      ]
+    },
+    {
+      "id": "sepp-van-den-berg",
+      "name": "Sepp Van Den Berg",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "shea-charles",
+      "name": "Shea Charles",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "sidiki-cherif",
+      "name": "Sidiki Cherif",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "stephen-mfuni",
+      "name": "Stephen Mfuni",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "tarik-muharemovic",
+      "name": "Tarik Muharemović",
+      "identityMatchId": "2026-10-18-leeds-united-away"
+    },
+    {
+      "id": "tatsuhiro-sakamoto",
+      "name": "Tatsuhiro Sakamoto",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "taylor-harwood-bellis",
+      "name": "Taylor Harwood-Bellis",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "thierno-barry",
+      "name": "Thierno Barry",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "timothy-castagne",
+      "name": "Timothy Castagne",
+      "identityMatchId": "2026-09-20-fulham-away"
+    },
+    {
+      "id": "tino-livramento",
+      "name": "Tino Livramento",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "trey-nyoni",
+      "name": "Trey Nyoni",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "tyler-adams",
+      "name": "Tyler Adams",
+      "identityMatchId": "2026-10-25-bournemouth-home"
+    },
+    {
+      "id": "tyrique-george",
+      "name": "Tyrique George",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "valentin-barco",
+      "name": "Valentín Barco",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "victor-lindelof",
+      "name": "Victor Lindelöf",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    },
+    {
+      "id": "victor-munoz",
+      "name": "Víctor Muñoz",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "victor-torp",
+      "name": "Victor Torp",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "virgil-van-dijk",
+      "name": "Virgil van Dijk",
+      "identityMatchId": "2026-11-22-liverpool-away"
+    },
+    {
+      "id": "vitaliy-mykolenko",
+      "name": "Vitaliy Mykolenko",
+      "identityMatchId": "2026-09-06-everton-away"
+    },
+    {
+      "id": "vitaly-janelt",
+      "name": "Vitaly Janelt",
+      "identityMatchId": "2026-11-28-brentford-home"
+    },
+    {
+      "id": "wesley-fofana",
+      "name": "Wesley Fofana",
+      "identityMatchId": "2026-10-31-chelsea-away"
+    },
+    {
+      "id": "will-osula",
+      "name": "Will Osula",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "yann-gboho",
+      "name": "Yann Gboho",
+      "identityMatchId": "2026-12-05-coventry-city-home"
+    },
+    {
+      "id": "yoane-wissa",
+      "name": "Yoane Wissa",
+      "identityMatchId": "2026-12-02-newcastle-away"
+    },
+    {
+      "id": "zion-suzuki",
+      "name": "Zion Suzuki",
+      "identityMatchId": "2026-11-08-aston-villa-home"
+    }
+  ]
+}

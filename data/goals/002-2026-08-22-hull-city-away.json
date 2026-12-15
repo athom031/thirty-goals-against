@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "goal": {
+    "goalId": "goal-002",
+    "matchId": "2026-08-22-hull-city-away",
+    "playType": "free_kick",
+    "clip": {
+      "sourceId": "nbc-highlights",
+      "youtubeVideoId": "NR74IpnbJNk",
+      "startSeconds": 367,
+      "endSeconds": 394,
+      "reviewedReplayEndSeconds": 422,
+      "footageReviewed": true
+    },
+    "phases": [
+      {
+        "id": "goal-002-hull-free-kick",
+        "teamInPossessionId": "hull-city",
+        "startType": "free_kick",
+        "events": [
+          {
+            "id": "goal-002-event-01",
+            "type": "free_kick",
+            "actorId": "regan-slater",
+            "observation": "From the left, Slater strikes a right-footed inswinger towards the far post on Lammens's left.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 367,
+                "endSeconds": 394
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "38′ goal entry"
+              }
+            ]
+          },
+          {
+            "id": "goal-002-event-02",
+            "type": "header",
+            "actorId": "nobel-mendy",
+            "pitchZone": "united_penalty_area",
+            "outcome": "goal",
+            "observation": "Mendy meets the delivery at the back post and heads it past Lammens to the goalkeeper's left.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 367,
+                "endSeconds": 394
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "38′ goal entry"
+              }
+            ]
+          }
+        ],
+        "offBallObservations": [
+          {
+            "id": "goal-002-observation-06",
+            "type": "decoy_run",
+            "playerId": "mohamed-belloumi",
+            "relatedPlayerIds": [
+              "regan-slater"
+            ],
+            "observation": "Left-footed Belloumi and right-footed Slater are both positioned to take the free kick. Belloumi runs over the ball before Slater strikes it.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 367,
+                "endSeconds": 394
+              }
+            ]
+          },
+          {
+            "id": "goal-002-observation-01",
+            "type": "starting_position",
+            "playerId": "nobel-mendy",
+            "relatedPlayerIds": [
+              "bruno-fernandes",
+              "matt-crooks",
+              "youri-tielemans",
+              "oli-mcburnie",
+              "harry-maguire",
+              "ayden-heaven",
+              "elliot-stroud",
+              "noussair-mazraoui",
+              "semi-ajayi",
+              "luke-shaw",
+              "john-egan",
+              "andrey-santos"
+            ],
+            "observation": "Before the kick, Fernandes, Crooks, Tielemans, McBurnie, Maguire, Heaven, Stroud, Mazraoui, Ajayi, Shaw, Egan and Santos are in a line in that order. Mendy starts just behind the part of the line formed by Mazraoui, Ajayi, Shaw, Egan and Santos.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 367,
+                "endSeconds": 422
+              }
+            ]
+          },
+          {
+            "id": "goal-002-observation-02",
+            "type": "starting_position",
+            "playerId": "patrick-dorgu",
+            "relatedPlayerIds": [
+              "youri-tielemans",
+              "oli-mcburnie",
+              "harry-maguire"
+            ],
+            "observation": "Dorgu starts slightly behind Tielemans, McBurnie and Maguire.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 367,
+                "endSeconds": 422
+              }
+            ]
+          },
+          {
+            "id": "goal-002-observation-03",
+            "type": "forward_run",
+            "playerId": "nobel-mendy",
+            "relatedPlayerIds": [
+              "noussair-mazraoui",
+              "semi-ajayi",
+              "luke-shaw",
+              "john-egan",
+              "andrey-santos"
+            ],
+            "observation": "As Slater strikes the ball, Mendy accelerates through the line near Mazraoui, Ajayi, Shaw, Egan and Santos towards the back post.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 367,
+                "endSeconds": 422
+              }
+            ]
+          },
+          {
+            "id": "goal-002-observation-04",
+            "type": "marking",
+            "playerId": "luke-shaw",
+            "relatedPlayerIds": [
+              "nobel-mendy",
+              "semi-ajayi"
+            ],
+            "observation": "Ajayi is alongside Mendy near the back post as the ball arrives. Shaw is the only United defender close to both players when Mendy makes contact.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 367,
+                "endSeconds": 422
+              }
+            ]
+          },
+          {
+            "id": "goal-002-observation-05",
+            "type": "positioning",
+            "playerId": "senne-lammens",
+            "relatedPlayerIds": [
+              "nobel-mendy"
+            ],
+            "observation": "Lammens is central when Mendy meets the cross and cannot reach the header to his left.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 367,
+                "endSeconds": 422
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "interpretations": [
+      {
+        "id": "goal-002-free-kick-decoy",
+        "assessment": "Belloumi's run over the ball gives Hull a credible left-footed option until Slater takes the kick with his right foot.",
+        "evidenceIds": [
+          "goal-002-observation-06",
+          "goal-002-event-01"
+        ]
+      },
+      {
+        "id": "goal-002-back-post-coverage",
+        "assessment": "Mendy's run from behind the line brings him alongside Ajayi at the back post. With Shaw the only nearby defender, Mendy gets to the delivery first.",
+        "evidenceIds": [
+          "goal-002-observation-01",
+          "goal-002-observation-03",
+          "goal-002-observation-04",
+          "goal-002-event-02"
+        ],
+        "evidenceGap": "The footage review leaves United's assigned marking responsibilities unknown."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "nbc-highlights",
+      "publisher": "NBC Sports",
+      "url": "https://www.youtube.com/watch?v=NR74IpnbJNk"
+    },
+    {
+      "id": "nbc-live",
+      "publisher": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/premier-league-live-updates-score-goals-highlights-stats-stream-tv-2026-august-22"
+    }
+  ]
+}
