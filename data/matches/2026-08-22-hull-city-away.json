@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-08-22-hull-city-away",
+  "date": "2026-08-22",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 1,
+  "opponent": "Hull City",
+  "opponentId": "hull-city",
+  "venue": "away",
+  "finalScore": {
+    "united": 0,
+    "opponent": 2
+  },
+  "homeTeamId": "hull-city",
+  "awayTeamId": "manchester-united",
+  "unitedManager": {
+    "id": "michael-carrick",
+    "name": "Michael Carrick",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "hull-city",
+      "startingPlayerIds": [
+        "kostas-tzolakis",
+        "semi-ajayi",
+        "lewie-coyle",
+        "john-egan",
+        "nobel-mendy",
+        "ryan-giles",
+        "matt-crooks",
+        "regan-slater",
+        "elliot-stroud",
+        "mohamed-belloumi",
+        "oli-mcburnie"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "harry-maguire",
+        "luke-shaw",
+        "patrick-dorgu",
+        "ayden-heaven",
+        "noussair-mazraoui",
+        "andrey-santos",
+        "bruno-fernandes",
+        "youri-tielemans",
+        "matheus-cunha",
+        "bryan-mbeumo"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "goal",
+      "teamId": "hull-city",
+      "reportedMinute": "17",
+      "scorerId": "semi-ajayi",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-001"
+    },
+    {
+      "type": "goal",
+      "teamId": "hull-city",
+      "reportedMinute": "38",
+      "scorerId": "nobel-mendy",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-002"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "46",
+      "playerOnId": "marcus-rashford",
+      "playerOffId": "patrick-dorgu",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "hull-city",
+      "reportedMinute": "64",
+      "playerOnId": "lucas-herrington",
+      "playerOffId": "nobel-mendy",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "hull-city",
+      "reportedMinute": "64",
+      "playerOnId": "paddy-mcnair",
+      "playerOffId": "semi-ajayi",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "67",
+      "playerOnId": "kobbie-mainoo",
+      "playerOffId": "youri-tielemans",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "67",
+      "playerOnId": "benjamin-sesko",
+      "playerOffId": "andrey-santos",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "hull-city",
+      "reportedMinute": "70",
+      "playerOnId": "cody-drameh",
+      "playerOffId": "lewie-coyle",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "hull-city",
+      "reportedMinute": "71",
+      "playerOnId": "liam-millar",
+      "playerOffId": "elliot-stroud",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "80",
+      "playerOnId": "diogo-dalot",
+      "playerOffId": "noussair-mazraoui",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "80",
+      "playerOnId": "shea-lacey",
+      "playerOffId": "matheus-cunha",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "hull-city",
+      "reportedMinute": "85",
+      "playerOnId": "matt-targett",
+      "playerOffId": "ryan-giles",
+      "sourceId": "match-report"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/hull-city-v-manchester-united-22-august-2026-394100/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/hull-city-vs-manchester-united/teams/559447"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

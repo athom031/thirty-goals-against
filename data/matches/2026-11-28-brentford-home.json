@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-11-28-brentford-home",
+  "date": "2026-11-28",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 12,
+  "opponent": "Brentford",
+  "opponentId": "brentford",
+  "venue": "home",
+  "finalScore": {
+    "united": 0,
+    "opponent": 4
+  },
+  "homeTeamId": "manchester-united",
+  "awayTeamId": "brentford",
+  "unitedManager": {
+    "id": "mauricio-pochettino",
+    "name": "Mauricio Pochettino",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "harry-maguire",
+        "lisandro-martinez",
+        "leny-yoro",
+        "diogo-dalot",
+        "patrick-dorgu",
+        "bruno-fernandes",
+        "kobbie-mainoo",
+        "youri-tielemans",
+        "amad-diallo",
+        "joshua-zirkzee"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "brentford",
+      "startingPlayerIds": [
+        "caoimhin-kelleher",
+        "michael-kayode",
+        "sepp-van-den-berg",
+        "kristoffer-ajer",
+        "keane-lewis-potter",
+        "vitaly-janelt",
+        "mamadou-sangare",
+        "jaidon-anthony",
+        "mikkel-damsgaard",
+        "dango-ouattara",
+        "callum-wilson"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "goal",
+      "teamId": "brentford",
+      "reportedMinute": "19",
+      "scorerId": "callum-wilson",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-024"
+    },
+    {
+      "type": "goal",
+      "teamId": "brentford",
+      "reportedMinute": "32",
+      "scorerId": "callum-wilson",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-025"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "46",
+      "playerOnId": "luke-shaw",
+      "playerOffId": "lisandro-martinez",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "46",
+      "playerOnId": "bryan-mbeumo",
+      "playerOffId": "amad-diallo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "brentford",
+      "reportedMinute": "53",
+      "playerOnId": "kevin-schade",
+      "playerOffId": "callum-wilson",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "63",
+      "playerOnId": "matheus-cunha",
+      "playerOffId": "joshua-zirkzee",
+      "sourceId": "match-report",
+      "alternateReportedMinutes": [
+        {
+          "minute": "62",
+          "sourceId": "google-match-timeline",
+          "locator": "Lineups tab; the Timeline tab shows 63′"
+        },
+        {
+          "minute": "62",
+          "sourceId": "united-match-report",
+          "locator": "United lineup"
+        }
+      ]
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "70",
+      "playerOnId": "shea-lacey",
+      "playerOffId": "patrick-dorgu",
+      "sourceId": "match-report",
+      "alternateReportedMinutes": [
+        {
+          "minute": "71",
+          "sourceId": "google-match-timeline",
+          "locator": "Timeline tab; the Lineups tab shows 70′"
+        }
+      ]
+    },
+    {
+      "type": "substitution",
+      "teamId": "brentford",
+      "reportedMinute": "70",
+      "playerOnId": "mathias-jensen",
+      "playerOffId": "mikkel-damsgaard",
+      "sourceId": "match-report",
+      "alternateReportedMinutes": [
+        {
+          "minute": "71",
+          "sourceId": "google-match-timeline",
+          "locator": "Timeline tab; the Lineups tab shows 70′"
+        }
+      ]
+    },
+    {
+      "type": "goal",
+      "teamId": "brentford",
+      "reportedMinute": "82",
+      "scorerId": "kristoffer-ajer",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "united-match-report",
+      "alternateReportedMinutes": [
+        {
+          "minute": "83",
+          "sourceId": "match-report"
+        }
+      ],
+      "goalId": "goal-026"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "83",
+      "playerOnId": "mason-mount",
+      "playerOffId": "youri-tielemans",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "brentford",
+      "reportedMinute": "87",
+      "playerOnId": "el-hadji-malick-diouf",
+      "playerOffId": "jaidon-anthony",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "brentford",
+      "reportedMinute": "87",
+      "playerOnId": "fabio-carvalho",
+      "playerOffId": "dango-ouattara",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "brentford",
+      "reportedMinute": "90+1",
+      "scorerId": "kevin-schade",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "alternateReportedMinutes": [
+        {
+          "minute": "90+2",
+          "sourceId": "united-match-report"
+        }
+      ],
+      "goalId": "goal-027"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/manchester-united-v-brentford-28-november-2026-395951/"
+    },
+    {
+      "id": "united-match-report",
+      "publisher": "Manchester United",
+      "url": "https://www.manutd.com/en/matches/mens-team/manchester-united-v-brentford-premier-league-20261128"
+    },
+    {
+      "id": "google-match-timeline",
+      "publisher": "Google match panel",
+      "url": "https://www.google.com/search?q=manchester+united+vs+brentford#sie=m;/g/11nqdd1l_v;2;/m/02_tc;tl;fp;1;;;;-1"
+    },
+    {
+      "id": "tnt-live-commentary",
+      "publisher": "TNT Sports",
+      "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/manchester-united-brentford_mtc21883062/live-commentary.shtml"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-united-vs-brentford/teams/559561"
+    }
+  ],
+  "verifiedEventOrder": [
+    {
+      "before": {
+        "type": "goal",
+        "goalId": "goal-026"
+      },
+      "after": {
+        "type": "substitution",
+        "playerOnId": "mason-mount",
+        "playerOffId": "youri-tielemans"
+      },
+      "evidence": [
+        {
+          "sourceId": "google-match-timeline",
+          "reviewedBy": "Alan"
+        },
+        {
+          "sourceId": "tnt-live-commentary",
+          "locator": "Ajer goal and Mount substitution entries"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups",
+      "google-match-timeline"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

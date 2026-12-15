@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-09-13-manchester-city-home",
+  "date": "2026-09-13",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 4,
+  "opponent": "Manchester City",
+  "opponentId": "manchester-city",
+  "venue": "home",
+  "finalScore": {
+    "united": 0,
+    "opponent": 1
+  },
+  "homeTeamId": "manchester-united",
+  "awayTeamId": "manchester-city",
+  "unitedManager": {
+    "id": "michael-carrick",
+    "name": "Michael Carrick",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "harry-maguire",
+        "lisandro-martinez",
+        "diogo-dalot",
+        "patrick-dorgu",
+        "bruno-fernandes",
+        "kobbie-mainoo",
+        "youri-tielemans",
+        "matheus-cunha",
+        "bryan-mbeumo",
+        "marcus-rashford"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "manchester-city",
+      "startingPlayerIds": [
+        "gianluigi-donnarumma",
+        "josko-gvardiol",
+        "ruben-dias",
+        "marc-guehi",
+        "matheus-nunes",
+        "elliott-anderson",
+        "enzo-fernandez",
+        "rayan-cherki",
+        "phil-foden",
+        "erling-haaland",
+        "antoine-semenyo"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "dismissal",
+      "teamId": "manchester-city",
+      "reportedMinute": "23",
+      "playerId": "phil-foden",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-city",
+      "reportedMinute": "46",
+      "playerOnId": "iliman-n-diaye",
+      "playerOffId": "rayan-cherki",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-city",
+      "reportedMinute": "60",
+      "scorerId": "erling-haaland",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-007"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "67",
+      "playerOnId": "benjamin-sesko",
+      "playerOffId": "youri-tielemans",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-city",
+      "reportedMinute": "82",
+      "playerOnId": "nico-o-reilly",
+      "playerOffId": "enzo-fernandez",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "83",
+      "playerOnId": "joshua-zirkzee",
+      "playerOffId": "marcus-rashford",
+      "sourceId": "match-report"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/manchester-united-v-manchester-city-13-september-2026-394437/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-united-vs-manchester-city/teams/7250158951660979232"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-10-18-leeds-united-away",
+  "date": "2026-10-18",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 7,
+  "opponent": "Leeds United",
+  "opponentId": "leeds-united",
+  "venue": "away",
+  "finalScore": {
+    "united": 1,
+    "opponent": 1
+  },
+  "homeTeamId": "leeds-united",
+  "awayTeamId": "manchester-united",
+  "unitedManager": {
+    "id": "michael-carrick",
+    "name": "Michael Carrick",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "leeds-united",
+      "startingPlayerIds": [
+        "james-trafford",
+        "jayden-bogle",
+        "nico-elvedi",
+        "tarik-muharemovic",
+        "ethan-ampadu",
+        "gabriel-gudmundsson",
+        "james-justin",
+        "anton-stach",
+        "ao-tanaka",
+        "noah-okafor",
+        "dominic-calvert-lewin"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "harry-maguire",
+        "lisandro-martinez",
+        "leny-yoro",
+        "diogo-dalot",
+        "andrey-santos",
+        "carlos-baleba",
+        "bruno-fernandes",
+        "youri-tielemans",
+        "amad-diallo",
+        "bryan-mbeumo"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "35",
+      "scorerId": "bryan-mbeumo",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "46",
+      "playerOnId": "noussair-mazraoui",
+      "playerOffId": "lisandro-martinez",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "leeds-united",
+      "reportedMinute": "51",
+      "scorerId": "dominic-calvert-lewin",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-010"
+    },
+    {
+      "type": "substitution",
+      "teamId": "leeds-united",
+      "reportedMinute": "74",
+      "playerOnId": "lukas-nmecha",
+      "playerOffId": "noah-okafor",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "74",
+      "playerOnId": "mason-mount",
+      "playerOffId": "carlos-baleba",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "leeds-united",
+      "reportedMinute": "81",
+      "playerOnId": "sean-longstaff",
+      "playerOffId": "ao-tanaka",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "84",
+      "playerOnId": "matheus-cunha",
+      "playerOffId": "youri-tielemans",
+      "sourceId": "match-report"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/leeds-united-v-manchester-united-18-october-2026-395576/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/leeds-united-vs-manchester-united/teams/559509"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

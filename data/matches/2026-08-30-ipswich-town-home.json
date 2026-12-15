@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-08-30-ipswich-town-home",
+  "date": "2026-08-30",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 2,
+  "opponent": "Ipswich Town",
+  "opponentId": "ipswich-town",
+  "venue": "home",
+  "finalScore": {
+    "united": 5,
+    "opponent": 2
+  },
+  "homeTeamId": "manchester-united",
+  "awayTeamId": "ipswich-town",
+  "unitedManager": {
+    "id": "michael-carrick",
+    "name": "Michael Carrick",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "harry-maguire",
+        "lisandro-martinez",
+        "luke-shaw",
+        "diogo-dalot",
+        "bruno-fernandes",
+        "kobbie-mainoo",
+        "youri-tielemans",
+        "matheus-cunha",
+        "bryan-mbeumo",
+        "marcus-rashford"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "ipswich-town",
+      "startingPlayerIds": [
+        "kjell-scherpen",
+        "leif-davis",
+        "issa-diop",
+        "jacob-greaves",
+        "dara-o-shea",
+        "abdul-fatawu",
+        "sasa-lukic",
+        "marcelino-nunez",
+        "julio-enciso",
+        "daizen-maeda",
+        "emersonn"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "goal",
+      "teamId": "ipswich-town",
+      "reportedMinute": "29",
+      "scorerId": "leif-davis",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-003"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "40",
+      "scorerId": "bruno-fernandes",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "ipswich-town",
+      "reportedMinute": "46",
+      "playerOnId": "chuba-akpom",
+      "playerOffId": "emersonn",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "56",
+      "scorerId": "jacob-greaves",
+      "ownGoal": true,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "61",
+      "scorerId": "bruno-fernandes",
+      "ownGoal": false,
+      "penalty": true,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "ipswich-town",
+      "reportedMinute": "62",
+      "playerOnId": "exequiel-palacios",
+      "playerOffId": "marcelino-nunez",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "68",
+      "scorerId": "bruno-fernandes",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "73",
+      "playerOnId": "noussair-mazraoui",
+      "playerOffId": "luke-shaw",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "ipswich-town",
+      "reportedMinute": "73",
+      "playerOnId": "darnell-furlong",
+      "playerOffId": "daizen-maeda",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "ipswich-town",
+      "reportedMinute": "73",
+      "playerOnId": "abdoul-ouattara",
+      "playerOffId": "sasa-lukic",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "74",
+      "playerOnId": "leny-yoro",
+      "playerOffId": "diogo-dalot",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "80",
+      "playerOnId": "andrey-santos",
+      "playerOffId": "kobbie-mainoo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "80",
+      "playerOnId": "patrick-dorgu",
+      "playerOffId": "marcus-rashford",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "80",
+      "playerOnId": "benjamin-sesko",
+      "playerOffId": "matheus-cunha",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "82",
+      "scorerId": "bryan-mbeumo",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "ipswich-town",
+      "reportedMinute": "83",
+      "playerOnId": "kasey-mcateer",
+      "playerOffId": "abdul-fatawu",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "ipswich-town",
+      "reportedMinute": "90+1",
+      "scorerId": "chuba-akpom",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-004"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/manchester-united-v-ipswich-town-30-august-2026-394117/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-united-vs-ipswich-town/teams/559461"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

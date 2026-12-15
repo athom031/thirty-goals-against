@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-05-coventry-city-home",
+  "date": "2026-12-05",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 14,
+  "opponent": "Coventry City",
+  "opponentId": "coventry-city",
+  "venue": "home",
+  "finalScore": {
+    "united": 3,
+    "opponent": 1
+  },
+  "homeTeamId": "manchester-united",
+  "awayTeamId": "coventry-city",
+  "unitedManager": {
+    "id": "mauricio-pochettino",
+    "name": "Mauricio Pochettino",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "harry-maguire",
+        "luke-shaw",
+        "leny-yoro",
+        "diogo-dalot",
+        "andrey-santos",
+        "bruno-fernandes",
+        "mason-mount",
+        "youri-tielemans",
+        "matheus-cunha",
+        "bryan-mbeumo"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "coventry-city",
+      "startingPlayerIds": [
+        "carl-rushworth",
+        "stephen-mfuni",
+        "ethan-pinnock",
+        "bobby-thomas",
+        "milan-van-ewijk",
+        "matt-grimes",
+        "jack-rudoni",
+        "tatsuhiro-sakamoto",
+        "yann-gboho",
+        "victor-torp",
+        "brandon-thomas-asante"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "4",
+      "playerOnId": "matthijs-de-ligt",
+      "playerOffId": "leny-yoro",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "8",
+      "scorerId": "matheus-cunha",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "10",
+      "scorerId": "matheus-cunha",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "30",
+      "scorerId": "bruno-fernandes",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "46",
+      "playerOnId": "ayden-heaven",
+      "playerOffId": "luke-shaw",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "coventry-city",
+      "reportedMinute": "46",
+      "playerOnId": "jay-dasilva",
+      "playerOffId": "yann-gboho",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "coventry-city",
+      "reportedMinute": "53",
+      "scorerId": "jack-rudoni",
+      "ownGoal": false,
+      "penalty": true,
+      "sourceId": "match-report",
+      "goalId": "goal-030"
+    },
+    {
+      "type": "substitution",
+      "teamId": "coventry-city",
+      "reportedMinute": "62",
+      "playerOnId": "gustavo-hamer",
+      "playerOffId": "matt-grimes",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "coventry-city",
+      "reportedMinute": "62",
+      "playerOnId": "ephron-mason-clark",
+      "playerOffId": "milan-van-ewijk",
+      "sourceId": "match-report",
+      "alternateReportedMinutes": [
+        {
+          "minute": "63",
+          "sourceId": "sky-lineups"
+        }
+      ]
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "69",
+      "playerOnId": "patrick-dorgu",
+      "playerOffId": "matheus-cunha",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "76",
+      "playerOnId": "joshua-zirkzee",
+      "playerOffId": "bryan-mbeumo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "76",
+      "playerOnId": "noussair-mazraoui",
+      "playerOffId": "harry-maguire",
+      "sourceId": "match-report",
+      "alternateReportedMinutes": [
+        {
+          "minute": "77",
+          "sourceId": "sky-lineups"
+        }
+      ]
+    },
+    {
+      "type": "substitution",
+      "teamId": "coventry-city",
+      "reportedMinute": "79",
+      "playerOnId": "sidiki-cherif",
+      "playerOffId": "brandon-thomas-asante",
+      "sourceId": "match-report"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/manchester-united-v-coventry-city-05-december-2026-396317/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/man-utd-vs-coventry/teams/7728127439048259232"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

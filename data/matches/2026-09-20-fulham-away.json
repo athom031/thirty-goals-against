@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-09-20-fulham-away",
+  "date": "2026-09-20",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 5,
+  "opponent": "Fulham",
+  "opponentId": "fulham",
+  "venue": "away",
+  "finalScore": {
+    "united": 1,
+    "opponent": 1
+  },
+  "homeTeamId": "fulham",
+  "awayTeamId": "manchester-united",
+  "unitedManager": {
+    "id": "michael-carrick",
+    "name": "Michael Carrick",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "fulham",
+      "startingPlayerIds": [
+        "bernd-leno",
+        "david-affengruber",
+        "calvin-bassey",
+        "timothy-castagne",
+        "shea-charles",
+        "antonee-robinson",
+        "sander-berge",
+        "oscar-bobb",
+        "josh-king",
+        "alex-iwobi",
+        "gonzalo-garcia"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "harry-maguire",
+        "lisandro-martinez",
+        "luke-shaw",
+        "diogo-dalot",
+        "bruno-fernandes",
+        "kobbie-mainoo",
+        "youri-tielemans",
+        "matheus-cunha",
+        "bryan-mbeumo",
+        "marcus-rashford"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "goal",
+      "teamId": "fulham",
+      "reportedMinute": "63",
+      "scorerId": "lisandro-martinez",
+      "ownGoal": true,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-008"
+    },
+    {
+      "type": "substitution",
+      "teamId": "fulham",
+      "reportedMinute": "71",
+      "playerOnId": "kevin",
+      "playerOffId": "oscar-bobb",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "fulham",
+      "reportedMinute": "71",
+      "playerOnId": "cesar-palacios",
+      "playerOffId": "alex-iwobi",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "fulham",
+      "reportedMinute": "77",
+      "playerOnId": "hugo-larsson",
+      "playerOffId": "sander-berge",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "77",
+      "playerOnId": "joshua-zirkzee",
+      "playerOffId": "marcus-rashford",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "fulham",
+      "reportedMinute": "80",
+      "playerOnId": "joachim-andersen",
+      "playerOffId": "josh-king",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "fulham",
+      "reportedMinute": "80",
+      "playerOnId": "rodrigo-muniz",
+      "playerOffId": "gonzalo-garcia",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "80",
+      "playerOnId": "mason-mount",
+      "playerOffId": "kobbie-mainoo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "84",
+      "playerOnId": "patrick-dorgu",
+      "playerOffId": "luke-shaw",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "89",
+      "scorerId": "matheus-cunha",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/fulham-v-manchester-united-20-september-2026-394448/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/fulham-vs-man-utd/teams/559488"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

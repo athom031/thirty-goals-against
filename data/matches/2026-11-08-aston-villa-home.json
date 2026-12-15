@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-11-08-aston-villa-home",
+  "date": "2026-11-08",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 10,
+  "opponent": "Aston Villa",
+  "opponentId": "aston-villa",
+  "venue": "home",
+  "finalScore": {
+    "united": 4,
+    "opponent": 4
+  },
+  "homeTeamId": "manchester-united",
+  "awayTeamId": "aston-villa",
+  "unitedManager": {
+    "id": "michael-carrick",
+    "name": "Michael Carrick",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "harry-maguire",
+        "leny-yoro",
+        "diogo-dalot",
+        "noussair-mazraoui",
+        "bruno-fernandes",
+        "kobbie-mainoo",
+        "youri-tielemans",
+        "amad-diallo",
+        "matheus-cunha",
+        "bryan-mbeumo"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "aston-villa",
+      "startingPlayerIds": [
+        "zion-suzuki",
+        "taylor-harwood-bellis",
+        "victor-lindelof",
+        "ian-maatsen",
+        "pau-torres",
+        "boubacar-kamara",
+        "johan-manzambi",
+        "john-mcginn",
+        "alysson",
+        "leon-goretzka",
+        "nicolas-jackson"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "goal",
+      "teamId": "aston-villa",
+      "reportedMinute": "1",
+      "scorerId": "alysson",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-016",
+      "alternateReportedMinutes": [
+        {
+          "minute": "2",
+          "sourceId": "united-scorer-list",
+          "locator": "Scorers list"
+        }
+      ]
+    },
+    {
+      "type": "goal",
+      "teamId": "aston-villa",
+      "reportedMinute": "4",
+      "scorerId": "nicolas-jackson",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-017"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "16",
+      "scorerId": "bruno-fernandes",
+      "ownGoal": false,
+      "penalty": true,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "44",
+      "scorerId": "youri-tielemans",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "46",
+      "playerOnId": "ayden-heaven",
+      "playerOffId": "harry-maguire",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "aston-villa",
+      "reportedMinute": "48",
+      "scorerId": "john-mcginn",
+      "ownGoal": false,
+      "penalty": true,
+      "sourceId": "match-report",
+      "goalId": "goal-018"
+    },
+    {
+      "type": "goal",
+      "teamId": "aston-villa",
+      "reportedMinute": "53",
+      "scorerId": "leon-goretzka",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-019"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "66",
+      "playerOnId": "patrick-dorgu",
+      "playerOffId": "diogo-dalot",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "66",
+      "playerOnId": "shea-lacey",
+      "playerOffId": "amad-diallo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "66",
+      "playerOnId": "mason-mount",
+      "playerOffId": "youri-tielemans",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "aston-villa",
+      "reportedMinute": "71",
+      "playerOnId": "ross-barkley",
+      "playerOffId": "alysson",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "aston-villa",
+      "reportedMinute": "71",
+      "playerOnId": "george-hemmings",
+      "playerOffId": "john-mcginn",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "aston-villa",
+      "reportedMinute": "78",
+      "playerOnId": "joao-gomes",
+      "playerOffId": "johan-manzambi",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "aston-villa",
+      "reportedMinute": "78",
+      "playerOnId": "ibrahim-mbaye",
+      "playerOffId": "leon-goretzka",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "83",
+      "playerOnId": "joshua-zirkzee",
+      "playerOffId": "bryan-mbeumo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "aston-villa",
+      "reportedMinute": "86",
+      "playerOnId": "brian-madjo",
+      "playerOffId": "nicolas-jackson",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "90+2",
+      "scorerId": "joshua-zirkzee",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "90+6",
+      "scorerId": "patrick-dorgu",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/manchester-united-v-aston-villa-08-november-2026-395938/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-united-vs-aston-villa/teams/559541"
+    },
+    {
+      "id": "united-scorer-list",
+      "publisher": "Manchester United match report",
+      "url": "https://www.manutd.com.es/en/news/match-report-manchester-united-4-aston-villa-4-match-report-8-nov-2026"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

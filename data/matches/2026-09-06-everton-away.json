@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-09-06-everton-away",
+  "date": "2026-09-06",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 3,
+  "opponent": "Everton",
+  "opponentId": "everton",
+  "venue": "away",
+  "finalScore": {
+    "united": 2,
+    "opponent": 2
+  },
+  "homeTeamId": "everton",
+  "awayTeamId": "manchester-united",
+  "unitedManager": {
+    "id": "michael-carrick",
+    "name": "Michael Carrick",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "everton",
+      "startingPlayerIds": [
+        "jordan-pickford",
+        "jarrad-branthwaite",
+        "vitaliy-mykolenko",
+        "james-tarkowski",
+        "james-garner",
+        "merlin-rohl",
+        "harrison-armstrong",
+        "kiernan-dewsbury-hall",
+        "tyrique-george",
+        "brennan-johnson",
+        "thierno-barry"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "harry-maguire",
+        "lisandro-martinez",
+        "luke-shaw",
+        "diogo-dalot",
+        "bruno-fernandes",
+        "kobbie-mainoo",
+        "youri-tielemans",
+        "matheus-cunha",
+        "bryan-mbeumo",
+        "marcus-rashford"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "47",
+      "scorerId": "bryan-mbeumo",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "everton",
+      "reportedMinute": "66",
+      "playerOnId": "jack-grealish",
+      "playerOffId": "brennan-johnson",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "70",
+      "playerOnId": "patrick-dorgu",
+      "playerOffId": "marcus-rashford",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "70",
+      "playerOnId": "benjamin-sesko",
+      "playerOffId": "matheus-cunha",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "everton",
+      "reportedMinute": "75",
+      "playerOnId": "hayden-hackney",
+      "playerOffId": "merlin-rohl",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "everton",
+      "reportedMinute": "77",
+      "playerOnId": "ainsley-maitland-niles",
+      "playerOffId": "james-garner",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "everton",
+      "reportedMinute": "83",
+      "scorerId": "tyrique-george",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-005"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "84",
+      "playerOnId": "andrey-santos",
+      "playerOffId": "kobbie-mainoo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "84",
+      "playerOnId": "leny-yoro",
+      "playerOffId": "diogo-dalot",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "88",
+      "scorerId": "benjamin-sesko",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "90+1",
+      "playerOnId": "noussair-mazraoui",
+      "playerOffId": "luke-shaw",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "everton",
+      "reportedMinute": "90+6",
+      "scorerId": "ainsley-maitland-niles",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-006"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/everton-v-manchester-united-06-september-2026-394427/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/everton-vs-manchester-united/teams/5908556440869709232"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

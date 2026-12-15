@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-10-10-tottenham-hotspur-home",
+  "date": "2026-10-10",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 6,
+  "opponent": "Tottenham Hotspur",
+  "opponentId": "tottenham-hotspur",
+  "venue": "home",
+  "finalScore": {
+    "united": 1,
+    "opponent": 1
+  },
+  "homeTeamId": "manchester-united",
+  "awayTeamId": "tottenham-hotspur",
+  "unitedManager": {
+    "id": "michael-carrick",
+    "name": "Michael Carrick",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "harry-maguire",
+        "lisandro-martinez",
+        "luke-shaw",
+        "leny-yoro",
+        "bruno-fernandes",
+        "kobbie-mainoo",
+        "youri-tielemans",
+        "amad-diallo",
+        "matheus-cunha",
+        "bryan-mbeumo"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "tottenham-hotspur",
+      "startingPlayerIds": [
+        "antonin-kinsky",
+        "marcos-senesi",
+        "jan-paul-van-hecke",
+        "archie-gray",
+        "destiny-udogie",
+        "lucas-bergvall",
+        "conor-gallagher",
+        "sandro-tonali",
+        "mohammed-kudus",
+        "savio",
+        "dominic-solanke"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "59",
+      "playerOnId": "carlos-baleba",
+      "playerOffId": "youri-tielemans",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "59",
+      "playerOnId": "diogo-dalot",
+      "playerOffId": "leny-yoro",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "59",
+      "playerOnId": "joshua-zirkzee",
+      "playerOffId": "amad-diallo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "tottenham-hotspur",
+      "reportedMinute": "66",
+      "playerOnId": "rodrigo-bentancur",
+      "playerOffId": "lucas-bergvall",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "tottenham-hotspur",
+      "reportedMinute": "66",
+      "playerOnId": "omar-marmoush",
+      "playerOffId": "mohammed-kudus",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "73",
+      "scorerId": "bryan-mbeumo",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "tottenham-hotspur",
+      "reportedMinute": "74",
+      "playerOnId": "james-maddison",
+      "playerOffId": "conor-gallagher",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "tottenham-hotspur",
+      "reportedMinute": "74",
+      "playerOnId": "micky-van-de-ven",
+      "playerOffId": "destiny-udogie",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "dismissal",
+      "teamId": "tottenham-hotspur",
+      "reportedMinute": "78",
+      "playerId": "rodrigo-bentancur",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "tottenham-hotspur",
+      "reportedMinute": "89",
+      "playerOnId": "mateus-fernandes",
+      "playerOffId": "marcos-senesi",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "tottenham-hotspur",
+      "reportedMinute": "90+2",
+      "scorerId": "dominic-solanke",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-009"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "90+5",
+      "playerOnId": "ayden-heaven",
+      "playerOffId": "luke-shaw",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "90+5",
+      "playerOnId": "marcus-rashford",
+      "playerOffId": "matheus-cunha",
+      "sourceId": "match-report"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/manchester-united-v-tottenham-hotspur-10-october-2026-395564/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-united-vs-tottenham-hotspur/teams/559502"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

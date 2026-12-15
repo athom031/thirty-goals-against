@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-11-22-liverpool-away",
+  "date": "2026-11-22",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 11,
+  "opponent": "Liverpool",
+  "opponentId": "liverpool",
+  "venue": "away",
+  "finalScore": {
+    "united": 0,
+    "opponent": 4
+  },
+  "homeTeamId": "liverpool",
+  "awayTeamId": "manchester-united",
+  "unitedManager": {
+    "id": "mauricio-pochettino",
+    "name": "Mauricio Pochettino",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "liverpool",
+      "startingPlayerIds": [
+        "alisson-becker",
+        "ronald-araujo",
+        "jeremy-jacquet",
+        "virgil-van-dijk",
+        "milos-kerkez",
+        "dominik-szoboszlai",
+        "alexis-mac-allister",
+        "florian-wirtz",
+        "bradley-barcola",
+        "rio-ngumoha",
+        "alexander-isak"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "matthijs-de-ligt",
+        "lisandro-martinez",
+        "leny-yoro",
+        "diogo-dalot",
+        "patrick-dorgu",
+        "bruno-fernandes",
+        "kobbie-mainoo",
+        "youri-tielemans",
+        "matheus-cunha",
+        "bryan-mbeumo"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "dismissal",
+      "teamId": "manchester-united",
+      "reportedMinute": "8",
+      "playerId": "leny-yoro",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "liverpool",
+      "reportedMinute": "10",
+      "scorerId": "dominik-szoboszlai",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-020"
+    },
+    {
+      "type": "goal",
+      "teamId": "liverpool",
+      "reportedMinute": "13",
+      "scorerId": "florian-wirtz",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-021",
+      "alternateReportedMinutes": [
+        {
+          "minute": "12",
+          "sourceId": "mufcinfo-season",
+          "locator": "22 November league result"
+        }
+      ]
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "22",
+      "playerOnId": "harry-maguire",
+      "playerOffId": "bryan-mbeumo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "46",
+      "playerOnId": "joshua-zirkzee",
+      "playerOffId": "matheus-cunha",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "65",
+      "playerOnId": "noussair-mazraoui",
+      "playerOffId": "patrick-dorgu",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "65",
+      "playerOnId": "mason-mount",
+      "playerOffId": "youri-tielemans",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "liverpool",
+      "reportedMinute": "66",
+      "scorerId": "rio-ngumoha",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-022"
+    },
+    {
+      "type": "substitution",
+      "teamId": "liverpool",
+      "reportedMinute": "72",
+      "playerOnId": "trey-nyoni",
+      "playerOffId": "alexis-mac-allister",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "liverpool",
+      "reportedMinute": "72",
+      "playerOnId": "victor-munoz",
+      "playerOffId": "bradley-barcola",
+      "sourceId": "match-report",
+      "alternateReportedMinutes": [
+        {
+          "minute": "73",
+          "sourceId": "united-match-report",
+          "locator": "Liverpool lineup"
+        }
+      ]
+    },
+    {
+      "type": "substitution",
+      "teamId": "liverpool",
+      "reportedMinute": "78",
+      "playerOnId": "jeremie-frimpong",
+      "playerOffId": "rio-ngumoha",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "liverpool",
+      "reportedMinute": "82",
+      "scorerId": "victor-munoz",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-023"
+    },
+    {
+      "type": "substitution",
+      "teamId": "liverpool",
+      "reportedMinute": "85",
+      "playerOnId": "joe-gomez",
+      "playerOffId": "ronald-araujo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "liverpool",
+      "reportedMinute": "85",
+      "playerOnId": "lewis-koumas",
+      "playerOffId": "alexander-isak",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "87",
+      "playerOnId": "andrey-santos",
+      "playerOffId": "kobbie-mainoo",
+      "sourceId": "match-report",
+      "alternateReportedMinutes": [
+        {
+          "minute": "88",
+          "sourceId": "united-match-report",
+          "locator": "United lineup"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/liverpool-v-manchester-united-22-november-2026-395947/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/liverpool-vs-manchester-united/teams/559550"
+    },
+    {
+      "id": "mufcinfo-season",
+      "publisher": "MUFCInfo",
+      "url": "https://www.mufcinfo.com/manupag/season/2026-2027"
+    },
+    {
+      "id": "united-match-report",
+      "publisher": "Manchester United",
+      "url": "https://www.manutd.com/en/news/report-liverpool-v-united-22-nov-2026"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

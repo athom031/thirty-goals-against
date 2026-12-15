@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-02-newcastle-away",
+  "date": "2026-12-02",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 13,
+  "opponent": "Newcastle United",
+  "opponentId": "newcastle-united",
+  "venue": "away",
+  "finalScore": {
+    "united": 1,
+    "opponent": 2
+  },
+  "homeTeamId": "newcastle-united",
+  "awayTeamId": "manchester-united",
+  "unitedManager": {
+    "id": "mauricio-pochettino",
+    "name": "Mauricio Pochettino",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "newcastle-united",
+      "startingPlayerIds": [
+        "lukas-hornicek",
+        "dan-burn",
+        "amar-dedic",
+        "lewis-hall",
+        "lewis-miley",
+        "malick-thiaw",
+        "jacob-ramsey",
+        "joe-willock",
+        "harvey-barnes",
+        "anthony-elanga",
+        "will-osula"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "matthijs-de-ligt",
+        "lisandro-martinez",
+        "luke-shaw",
+        "leny-yoro",
+        "patrick-dorgu",
+        "bruno-fernandes",
+        "kobbie-mainoo",
+        "youri-tielemans",
+        "amad-diallo",
+        "joshua-zirkzee"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "goal",
+      "teamId": "newcastle-united",
+      "reportedMinute": "30",
+      "scorerId": "harvey-barnes",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-028"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "46",
+      "playerOnId": "bryan-mbeumo",
+      "playerOffId": "patrick-dorgu",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "61",
+      "playerOnId": "matheus-cunha",
+      "playerOffId": "amad-diallo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "newcastle-united",
+      "reportedMinute": "65",
+      "playerOnId": "nico-gonzalez",
+      "playerOffId": "jacob-ramsey",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "newcastle-united",
+      "reportedMinute": "66",
+      "playerOnId": "jacob-murphy",
+      "playerOffId": "joe-willock",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "newcastle-united",
+      "reportedMinute": "66",
+      "playerOnId": "yoane-wissa",
+      "playerOffId": "will-osula",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "75",
+      "playerOnId": "andrey-santos",
+      "playerOffId": "youri-tielemans",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "75",
+      "playerOnId": "diogo-dalot",
+      "playerOffId": "lisandro-martinez",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "81",
+      "playerOnId": "ayden-heaven",
+      "playerOffId": "matthijs-de-ligt",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "newcastle-united",
+      "reportedMinute": "85",
+      "scorerId": "harvey-barnes",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-029"
+    },
+    {
+      "type": "goal",
+      "teamId": "manchester-united",
+      "reportedMinute": "88",
+      "scorerId": "luke-shaw",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "newcastle-united",
+      "reportedMinute": "90+2",
+      "playerOnId": "tino-livramento",
+      "playerOffId": "lewis-hall",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "newcastle-united",
+      "reportedMinute": "90+4",
+      "playerOnId": "aladji-bamba",
+      "playerOffId": "anthony-elanga",
+      "sourceId": "match-report"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/newcastle-united-v-manchester-united-02-december-2026-396311/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/teams/559572"
+    },
+    {
+      "id": "google-match-timeline",
+      "publisher": "Google match panel",
+      "url": "https://www.google.com/search?q=Newcastle+United+F.C.+vs+Manchester+United+F.C.#sie=m;/g/11z947yggw;2;/m/02_tc;tl;fp;1;;;;-1"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups",
+      "google-match-timeline"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

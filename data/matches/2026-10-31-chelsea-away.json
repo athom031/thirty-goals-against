@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-10-31-chelsea-away",
+  "date": "2026-10-31",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 9,
+  "opponent": "Chelsea",
+  "opponentId": "chelsea",
+  "venue": "away",
+  "finalScore": {
+    "united": 0,
+    "opponent": 2
+  },
+  "homeTeamId": "chelsea",
+  "awayTeamId": "manchester-united",
+  "unitedManager": {
+    "id": "michael-carrick",
+    "name": "Michael Carrick",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "chelsea",
+      "startingPlayerIds": [
+        "mike-penders",
+        "josh-acheampong",
+        "levi-colwill",
+        "wesley-fofana",
+        "marco-palestra",
+        "moises-caicedo",
+        "romeo-lavia",
+        "pedro-neto",
+        "estevao",
+        "cole-palmer",
+        "morgan-rogers"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "harry-maguire",
+        "lisandro-martinez",
+        "leny-yoro",
+        "diogo-dalot",
+        "andrey-santos",
+        "carlos-baleba",
+        "bruno-fernandes",
+        "amad-diallo",
+        "matheus-cunha",
+        "bryan-mbeumo"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "goal",
+      "teamId": "chelsea",
+      "reportedMinute": "50",
+      "scorerId": "morgan-rogers",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-014"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "58",
+      "playerOnId": "kobbie-mainoo",
+      "playerOffId": "carlos-baleba",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "dismissal",
+      "teamId": "manchester-united",
+      "reportedMinute": "63",
+      "playerId": "lisandro-martinez",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "chelsea",
+      "reportedMinute": "64",
+      "scorerId": "cole-palmer",
+      "ownGoal": false,
+      "penalty": true,
+      "sourceId": "match-report",
+      "goalId": "goal-015"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "66",
+      "playerOnId": "ayden-heaven",
+      "playerOffId": "andrey-santos",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "66",
+      "playerOnId": "mason-mount",
+      "playerOffId": "matheus-cunha",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "chelsea",
+      "reportedMinute": "74",
+      "playerOnId": "pep-chavarria",
+      "playerOffId": "marco-palestra",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "77",
+      "playerOnId": "joshua-zirkzee",
+      "playerOffId": "amad-diallo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "chelsea",
+      "reportedMinute": "87",
+      "playerOnId": "valentin-barco",
+      "playerOffId": "pedro-neto",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "chelsea",
+      "reportedMinute": "87",
+      "playerOnId": "malo-gusto",
+      "playerOffId": "estevao",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "chelsea",
+      "reportedMinute": "87",
+      "playerOnId": "danny-welbeck",
+      "playerOffId": "moises-caicedo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "chelsea",
+      "reportedMinute": "90+7",
+      "playerOnId": "geovany-quenda",
+      "playerOffId": "cole-palmer",
+      "sourceId": "match-report"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/chelsea-v-manchester-united-31-october-2026-395589/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/chelsea-vs-manchester-united/teams/559527"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}

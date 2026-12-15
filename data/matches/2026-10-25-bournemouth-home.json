@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-10-25-bournemouth-home",
+  "date": "2026-10-25",
+  "competition": "Premier League",
+  "season": "2026-27",
+  "leagueMatchNumber": 8,
+  "opponent": "Bournemouth",
+  "opponentId": "bournemouth",
+  "venue": "home",
+  "finalScore": {
+    "united": 0,
+    "opponent": 3
+  },
+  "homeTeamId": "manchester-united",
+  "awayTeamId": "bournemouth",
+  "unitedManager": {
+    "id": "michael-carrick",
+    "name": "Michael Carrick",
+    "sourceId": "match-report"
+  },
+  "lineups": [
+    {
+      "teamId": "manchester-united",
+      "startingPlayerIds": [
+        "senne-lammens",
+        "harry-maguire",
+        "leny-yoro",
+        "diogo-dalot",
+        "ayden-heaven",
+        "andrey-santos",
+        "carlos-baleba",
+        "mason-mount",
+        "youri-tielemans",
+        "amad-diallo",
+        "bryan-mbeumo"
+      ],
+      "sourceId": "match-report"
+    },
+    {
+      "teamId": "bournemouth",
+      "startingPlayerIds": [
+        "djor-e-petrovic",
+        "antonio-silva",
+        "james-hill",
+        "adam-smith",
+        "tyler-adams",
+        "adrien-truffert",
+        "lewis-cook",
+        "marcus-tavernier",
+        "rayan",
+        "evanilson",
+        "justin-kluivert"
+      ],
+      "sourceId": "match-report"
+    }
+  ],
+  "timeline": [
+    {
+      "type": "goal",
+      "teamId": "bournemouth",
+      "reportedMinute": "38",
+      "scorerId": "rayan",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-011"
+    },
+    {
+      "type": "goal",
+      "teamId": "bournemouth",
+      "reportedMinute": "43",
+      "scorerId": "marcus-tavernier",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-012"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "46",
+      "playerOnId": "matheus-cunha",
+      "playerOffId": "youri-tielemans",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "bournemouth",
+      "reportedMinute": "63",
+      "playerOnId": "ben-gannon-doak",
+      "playerOffId": "justin-kluivert",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "65",
+      "playerOnId": "lisandro-martinez",
+      "playerOffId": "ayden-heaven",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "goal",
+      "teamId": "bournemouth",
+      "reportedMinute": "71",
+      "scorerId": "evanilson",
+      "ownGoal": false,
+      "penalty": false,
+      "sourceId": "match-report",
+      "goalId": "goal-013"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "72",
+      "playerOnId": "joshua-zirkzee",
+      "playerOffId": "carlos-baleba",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "bournemouth",
+      "reportedMinute": "75",
+      "playerOnId": "ryan-christie",
+      "playerOffId": "lewis-cook",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "manchester-united",
+      "reportedMinute": "78",
+      "playerOnId": "shea-lacey",
+      "playerOffId": "amad-diallo",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "bournemouth",
+      "reportedMinute": "87",
+      "playerOnId": "amine-adli",
+      "playerOffId": "marcus-tavernier",
+      "sourceId": "match-report"
+    },
+    {
+      "type": "substitution",
+      "teamId": "bournemouth",
+      "reportedMinute": "87",
+      "playerOnId": "bafode-diakite",
+      "playerOffId": "adam-smith",
+      "sourceId": "match-report",
+      "alternateReportedMinutes": [
+        {
+          "minute": "88",
+          "sourceId": "sky-lineups"
+        }
+      ]
+    },
+    {
+      "type": "substitution",
+      "teamId": "bournemouth",
+      "reportedMinute": "87",
+      "playerOnId": "eli-kroupi",
+      "playerOffId": "evanilson",
+      "sourceId": "match-report"
+    }
+  ],
+  "sources": [
+    {
+      "id": "match-report",
+      "publisher": "11v11",
+      "url": "https://www.11v11.com/matches/manchester-united-v-afc-bournemouth-25-october-2026-395587/"
+    },
+    {
+      "id": "sky-lineups",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-united-vs-bournemouth/teams/5782183476081516232"
+    }
+  ],
+  "verification": {
+    "sourceIds": [
+      "sky-lineups"
+    ],
+    "checkedFields": [
+      "fixture",
+      "finalScore",
+      "startingXIs",
+      "substitutions",
+      "dismissals",
+      "goals"
+    ]
+  }
+}
