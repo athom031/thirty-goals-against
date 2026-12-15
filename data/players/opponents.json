@@ -21,6 +21,11 @@
       "id": "sky-ipswich-lineup",
       "publisher": "Sky Sports",
       "url": "https://www.skysports.com/football/manchester-united-vs-ipswich-town/teams/559461"
+    },
+    {
+      "id": "sky-everton-lineup",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/everton-vs-manchester-united/teams/5908556440869709232"
     }
   ],
   "players": [
@@ -63,7 +68,15 @@
     {
       "id": "ainsley-maitland-niles",
       "name": "Ainsley Maitland-Niles",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 2,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "aladji-bamba",
@@ -193,7 +206,15 @@
     {
       "id": "brennan-johnson",
       "name": "Brennan Johnson",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 22,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "brian-madjo",
@@ -477,7 +498,15 @@
     {
       "id": "harrison-armstrong",
       "name": "Harrison Armstrong",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 45,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "harvey-barnes",
@@ -497,7 +526,15 @@
     {
       "id": "hayden-hackney",
       "name": "Hayden Hackney",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 30,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "hugo-larsson",
@@ -535,7 +572,15 @@
     {
       "id": "jack-grealish",
       "name": "Jack Grealish",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 10,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "jack-rudoni",
@@ -573,7 +618,15 @@
     {
       "id": "james-garner",
       "name": "James Garner",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 37,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "james-hill",
@@ -593,7 +646,15 @@
     {
       "id": "james-tarkowski",
       "name": "James Tarkowski",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 6,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "james-trafford",
@@ -608,7 +669,15 @@
     {
       "id": "jarrad-branthwaite",
       "name": "Jarrad Branthwaite",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 4,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "jay-dasilva",
@@ -676,7 +745,15 @@
     {
       "id": "jordan-pickford",
       "name": "Jordan Pickford",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 1,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "josh-acheampong",
@@ -742,7 +819,15 @@
     {
       "id": "kiernan-dewsbury-hall",
       "name": "Kiernan Dewsbury-Hall",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 8,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "kjell-scherpen",
@@ -969,7 +1054,15 @@
     {
       "id": "merlin-rohl",
       "name": "Merlin Röhl",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 34,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "michael-kayode",
@@ -1283,7 +1376,15 @@
     {
       "id": "thierno-barry",
       "name": "Thierno Barry",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 11,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "timothy-castagne",
@@ -1308,7 +1409,15 @@
     {
       "id": "tyrique-george",
       "name": "Tyrique George",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 19,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "valentin-barco",
@@ -1338,7 +1447,15 @@
     {
       "id": "vitaliy-mykolenko",
       "name": "Vitaliy Mykolenko",
-      "identityMatchId": "2026-09-06-everton-away"
+      "identityMatchId": "2026-09-06-everton-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-06-everton-away",
+          "teamId": "everton",
+          "shirtNumber": 16,
+          "sourceId": "sky-everton-lineup"
+        }
+      ]
     },
     {
       "id": "vitaly-janelt",

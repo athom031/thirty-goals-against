@@ -180,7 +180,17 @@
                 "sourceId": "united-match-report",
                 "locator": "Late consolation paragraph"
               }
-            ]
+            ],
+            "xG": {
+              "value": 0.97,
+              "provider": "FotMob",
+              "sourceRefs": [
+                {
+                  "sourceId": "xg-lab-shot-table",
+                  "locator": "Player shot table, Chuba Akpom, 90+1′ goal"
+                }
+              ]
+            }
           }
         ],
         "offBallObservations": [
@@ -304,6 +314,11 @@
       "id": "sky-ipswich-lineup",
       "publisher": "Sky Sports",
       "url": "https://www.skysports.com/football/manchester-united-vs-ipswich-town/teams/559461"
+    },
+    {
+      "id": "xg-lab-shot-table",
+      "publisher": "xG Lab",
+      "url": "https://xglabfootball.com/en/explore/matches/manchester-united-ipswich-town-2026-08-30/"
     }
   ]
 }

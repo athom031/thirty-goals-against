@@ -134,7 +134,17 @@
                 "sourceId": "nbc-live",
                 "locator": "17′ goal entry"
               }
-            ]
+            ],
+            "xG": {
+              "value": 0.52,
+              "provider": "FotMob",
+              "sourceRefs": [
+                {
+                  "sourceId": "xg-lab-shot-table",
+                  "locator": "Player shot table, Semi Ajayi, 17′ goal"
+                }
+              ]
+            }
           }
         ],
         "offBallObservations": [
@@ -326,6 +336,11 @@
       "id": "guardian-match-report",
       "publisher": "The Guardian",
       "url": "https://www.theguardian.com/football/2026/aug/22/hull-manchester-united-premier-league-match-report"
+    },
+    {
+      "id": "xg-lab-shot-table",
+      "publisher": "xG Lab",
+      "url": "https://xglabfootball.com/en/explore/matches/hull-city-manchester-united-2026-08-22/"
     }
   ]
 }

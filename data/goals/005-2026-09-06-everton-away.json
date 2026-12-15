@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "goal": {
+    "goalId": "goal-005",
+    "matchId": "2026-09-06-everton-away",
+    "playType": "open_play",
+    "clip": {
+      "sourceId": "nbc-highlights",
+      "youtubeVideoId": "cPklX9Z9PWg",
+      "startSeconds": 578,
+      "endSeconds": 611,
+      "reviewedReplayEndSeconds": 650,
+      "footageReviewed": true
+    },
+    "phases": [
+      {
+        "id": "goal-005-everton-possession",
+        "teamInPossessionId": "everton",
+        "startType": "established_possession",
+        "events": [
+          {
+            "id": "goal-005-event-01",
+            "type": "pass",
+            "actorId": "vitaliy-mykolenko",
+            "recipientId": "hayden-hackney",
+            "pitchZone": "united_half",
+            "observation": "Everton already have the ball in United's half. Mykolenko passes to Hackney.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 578,
+                "endSeconds": 611
+              }
+            ]
+          },
+          {
+            "id": "goal-005-event-02",
+            "type": "carry",
+            "actorId": "hayden-hackney",
+            "pitchZone": "united_half",
+            "observation": "Hackney carries the ball forward through the centre.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 578,
+                "endSeconds": 611
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "Tyrique George goal entry"
+              }
+            ]
+          },
+          {
+            "id": "goal-005-event-03",
+            "type": "attempted_pass",
+            "actorId": "hayden-hackney",
+            "pitchZone": "united_half",
+            "outcome": "blocked",
+            "observation": "Hackney tries a through ball down the middle into the box.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 578,
+                "endSeconds": 611
+              }
+            ]
+          },
+          {
+            "id": "goal-005-event-04",
+            "type": "block",
+            "actorId": "lisandro-martinez",
+            "relatedPlayerIds": [
+              "hayden-hackney"
+            ],
+            "observation": "Martínez blocks Hackney's pass. The ball rebounds straight to Hackney without United gaining control.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 578,
+                "endSeconds": 611
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "Tyrique George goal entry"
+              },
+              {
+                "sourceId": "pl-match-report",
+                "locator": "83′ equalizer in the match recap"
+              }
+            ]
+          },
+          {
+            "id": "goal-005-event-05",
+            "type": "pass",
+            "actorId": "hayden-hackney",
+            "recipientId": "tyrique-george",
+            "observation": "Hackney gathers the rebound and passes out to George on Everton's right.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 578,
+                "endSeconds": 611
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "Tyrique George goal entry"
+              },
+              {
+                "sourceId": "pl-match-report",
+                "locator": "83′ equalizer in the match recap"
+              }
+            ]
+          },
+          {
+            "id": "goal-005-event-06",
+            "type": "touch",
+            "actorId": "tyrique-george",
+            "pitchZone": "united_penalty_area",
+            "observation": "George takes a touch farther out to his right, widening the angle before the shot.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 578,
+                "endSeconds": 611
+              }
+            ]
+          },
+          {
+            "id": "goal-005-event-07",
+            "type": "shot",
+            "actorId": "tyrique-george",
+            "pitchZone": "united_penalty_area",
+            "outcome": "goal",
+            "observation": "George strikes high inside the near post, into the top-right corner from the attacking perspective and to Lammens's upper left.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 578,
+                "endSeconds": 611
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "Tyrique George goal entry"
+              },
+              {
+                "sourceId": "pl-match-report",
+                "locator": "83′ equalizer in the match recap"
+              }
+            ],
+            "xG": {
+              "value": 0.04,
+              "provider": "FotMob",
+              "sourceRefs": [
+                {
+                  "sourceId": "xg-lab-shot-table",
+                  "locator": "Player shot table, Tyrique George, 83′ goal"
+                }
+              ]
+            }
+          },
+          {
+            "id": "goal-005-event-08",
+            "type": "attempted_save",
+            "actorId": "senne-lammens",
+            "outcome": "missed",
+            "observation": "Lammens dives to his left and cannot reach the shot.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 578,
+                "endSeconds": 611
+              }
+            ]
+          }
+        ],
+        "offBallObservations": [
+          {
+            "id": "goal-005-observation-01",
+            "type": "cover",
+            "playerId": "luke-shaw",
+            "relatedPlayerIds": [
+              "harrison-armstrong",
+              "tyrique-george"
+            ],
+            "observation": "Shaw moves in from George toward Harrison Armstrong (No. 45) as the attack comes through the middle.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 578,
+                "endSeconds": 650
+              },
+              {
+                "sourceId": "sky-everton-lineup",
+                "locator": "Everton starting XI, No. 45"
+              }
+            ]
+          },
+          {
+            "id": "goal-005-observation-02",
+            "type": "recovery_run",
+            "playerId": "luke-shaw",
+            "relatedPlayerIds": [
+              "tyrique-george"
+            ],
+            "observation": "After Martínez blocks the through ball, Shaw recovers out toward George as Hackney passes wide. George still has room to shoot without a block.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 578,
+                "endSeconds": 650
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "interpretations": [
+      {
+        "id": "goal-005-shaw-recovery",
+        "assessment": "Shaw moves inside to cover Armstrong and has to recover toward George after the deflection falls back to Hackney. George gets his shot away before Shaw can close the space.",
+        "evidenceIds": [
+          "goal-005-observation-01",
+          "goal-005-event-04",
+          "goal-005-event-05",
+          "goal-005-observation-02",
+          "goal-005-event-07"
+        ]
+      },
+      {
+        "id": "goal-005-wide-touch",
+        "assessment": "George's touch farther to the right narrows his shooting angle and may make a cross look more likely. That could help explain why Shaw holds off challenging before George shoots.",
+        "evidenceIds": [
+          "goal-005-event-06",
+          "goal-005-observation-02",
+          "goal-005-event-07"
+        ],
+        "evidenceGap": "The footage leaves Shaw's reasons for how he closed down George unknown."
+      },
+      {
+        "id": "goal-005-chance-quality",
+        "assessment": "FotMob values George's shot at 0.04 xG. His wide position on Everton's right leaves a narrow angle, and he finds the top corner at the near post.",
+        "evidenceIds": [
+          "goal-005-event-06",
+          "goal-005-event-07"
+        ]
+      }
+    ],
+    "sourceDisagreements": [
+      {
+        "subject": "reported_minute",
+        "resolution": "The match timeline uses the 83rd minute, consistent with Sky Sports and the broadcast clock reading about 82:24 as George shoots. NBC's final-score summary lists the 84th minute.",
+        "sourceRefs": [
+          {
+            "sourceId": "nbc-highlights",
+            "startSeconds": 590,
+            "endSeconds": 592
+          },
+          {
+            "sourceId": "nbc-live",
+            "locator": "Final-score summary"
+          },
+          {
+            "sourceId": "sky-match-report",
+            "locator": "83′ goal entry"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "nbc-highlights",
+      "publisher": "NBC Sports",
+      "url": "https://www.youtube.com/watch?v=cPklX9Z9PWg"
+    },
+    {
+      "id": "nbc-live",
+      "publisher": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/everton-vs-manchester-united-live-updates-score-goals-highlights-stats-2026-september-6"
+    },
+    {
+      "id": "pl-match-report",
+      "publisher": "Premier League",
+      "url": "https://www.premierleague.com/en/news/4706463/match-report"
+    },
+    {
+      "id": "sky-everton-lineup",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/everton-vs-manchester-united/teams/5908556440869709232"
+    },
+    {
+      "id": "sky-match-report",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/everton-vs-manchester-united/report/5908556440869709232"
+    },
+    {
+      "id": "xg-lab-shot-table",
+      "publisher": "xG Lab",
+      "url": "https://xglabfootball.com/en/explore/matches/everton-manchester-united-2026-09-06/"
+    }
+  ]
+}

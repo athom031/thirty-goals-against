@@ -52,7 +52,17 @@
                 "sourceId": "nbc-live",
                 "locator": "38′ goal entry"
               }
-            ]
+            ],
+            "xG": {
+              "value": 0.28,
+              "provider": "FotMob",
+              "sourceRefs": [
+                {
+                  "sourceId": "xg-lab-shot-table",
+                  "locator": "Player shot table, Nobel Mendy, 38′ goal"
+                }
+              ]
+            }
           }
         ],
         "offBallObservations": [
@@ -205,6 +215,11 @@
       "id": "nbc-live",
       "publisher": "NBC Sports",
       "url": "https://www.nbcsports.com/soccer/live/premier-league-live-updates-score-goals-highlights-stats-stream-tv-2026-august-22"
+    },
+    {
+      "id": "xg-lab-shot-table",
+      "publisher": "xG Lab",
+      "url": "https://xglabfootball.com/en/explore/matches/hull-city-manchester-united-2026-08-22/"
     }
   ]
 }

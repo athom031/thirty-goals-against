@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "goal": {
+    "goalId": "goal-006",
+    "matchId": "2026-09-06-everton-away",
+    "playType": "open_play",
+    "clip": {
+      "sourceId": "nbc-highlights",
+      "youtubeVideoId": "cPklX9Z9PWg",
+      "startSeconds": 783,
+      "endSeconds": 823,
+      "reviewedReplayEndSeconds": 865,
+      "footageReviewed": true
+    },
+    "phases": [
+      {
+        "id": "goal-006-everton-possession",
+        "teamInPossessionId": "everton",
+        "startType": "established_possession",
+        "events": [
+          {
+            "id": "goal-006-event-01",
+            "type": "pass",
+            "actorId": "jordan-pickford",
+            "recipientId": "jack-grealish",
+            "pitchZone": "everton_half",
+            "observation": "Pickford has the ball centrally in Everton's half and plays forward to Grealish on the left.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 783,
+                "endSeconds": 823
+              }
+            ]
+          },
+          {
+            "id": "goal-006-event-02",
+            "type": "pass",
+            "actorId": "jack-grealish",
+            "recipientId": "hayden-hackney",
+            "observation": "Grealish plays the ball forward to Hackney down Everton's left.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 783,
+                "endSeconds": 823
+              }
+            ]
+          },
+          {
+            "id": "goal-006-event-03",
+            "type": "cross",
+            "actorId": "hayden-hackney",
+            "recipientId": "kiernan-dewsbury-hall",
+            "observation": "Hackney crosses from the left into the middle of the penalty area for Dewsbury-Hall.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 783,
+                "endSeconds": 823
+              }
+            ]
+          },
+          {
+            "id": "goal-006-event-04",
+            "type": "attempted_clearance",
+            "actorId": "noussair-mazraoui",
+            "relatedPlayerIds": [
+              "kiernan-dewsbury-hall",
+              "ainsley-maitland-niles"
+            ],
+            "pitchZone": "united_penalty_area",
+            "observation": "Mazraoui steps in as Dewsbury-Hall is under pressure. His attempted clearance runs to Maitland-Niles several yards outside the penalty area.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 783,
+                "endSeconds": 823
+              },
+              {
+                "sourceId": "united-match-report",
+                "locator": "Stoppage-time equalizer paragraph"
+              },
+              {
+                "sourceId": "pl-everton-report",
+                "locator": "Maitland-Niles equalizer in the closing paragraph"
+              }
+            ]
+          },
+          {
+            "id": "goal-006-event-05",
+            "type": "shot",
+            "actorId": "ainsley-maitland-niles",
+            "pitchZone": "outside_united_penalty_area",
+            "outcome": "goal",
+            "observation": "Maitland-Niles runs onto the loose ball and strikes it first time with his right foot into the top-left corner, to Lammens's right.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 783,
+                "endSeconds": 823
+              },
+              {
+                "sourceId": "united-match-report",
+                "locator": "Stoppage-time equalizer paragraph"
+              },
+              {
+                "sourceId": "pl-everton-report",
+                "locator": "Maitland-Niles equalizer in the closing paragraph"
+              }
+            ],
+            "xG": {
+              "value": 0.03,
+              "provider": "FotMob",
+              "sourceRefs": [
+                {
+                  "sourceId": "xg-lab-shot-table",
+                  "locator": "Player shot table, Ainsley Maitland-Niles, 90+6′ goal"
+                }
+              ]
+            }
+          }
+        ],
+        "offBallObservations": [
+          {
+            "id": "goal-006-observation-01",
+            "type": "press",
+            "playerId": "youri-tielemans",
+            "relatedPlayerIds": [
+              "kiernan-dewsbury-hall"
+            ],
+            "observation": "Tielemans closes Dewsbury-Hall as Hackney's cross reaches the middle. Tielemans does not win the ball before Mazraoui steps in.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 783,
+                "endSeconds": 865
+              }
+            ]
+          },
+          {
+            "id": "goal-006-observation-02",
+            "type": "positioning",
+            "playerId": "senne-lammens",
+            "relatedPlayerIds": [
+              "ainsley-maitland-niles"
+            ],
+            "observation": "Lammens is positioned nearer the side Maitland-Niles shoots toward and does not make a visible attempt to save the shot.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 783,
+                "endSeconds": 865
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "interpretations": [
+      {
+        "id": "goal-006-clearance-to-shot",
+        "assessment": "Everton keep the attack alive when Mazraoui's clearance reaches Maitland-Niles outside the box. FotMob values the first-time shot from range at 0.03 xG. Maitland-Niles finds the top-left corner.",
+        "evidenceIds": [
+          "goal-006-event-04",
+          "goal-006-event-05"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "nbc-highlights",
+      "publisher": "NBC Sports",
+      "url": "https://www.youtube.com/watch?v=cPklX9Z9PWg"
+    },
+    {
+      "id": "united-match-report",
+      "publisher": "Manchester United",
+      "url": "https://www.manutd.com/en/news/report-everton-v-united-6-sep-2026"
+    },
+    {
+      "id": "pl-everton-report",
+      "publisher": "Everton",
+      "url": "https://www.premierleague.com/en/news/4711498/maitland-niles-injury-time-beauty-seals-dramatic-point-for-everton"
+    },
+    {
+      "id": "xg-lab-shot-table",
+      "publisher": "xG Lab",
+      "url": "https://xglabfootball.com/en/explore/matches/everton-manchester-united-2026-09-06/"
+    }
+  ]
+}
