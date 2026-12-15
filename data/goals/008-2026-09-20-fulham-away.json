@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "goal": {
+    "goalId": "goal-008",
+    "matchId": "2026-09-20-fulham-away",
+    "playType": "open_play",
+    "clip": {
+      "sourceId": "nbc-highlights",
+      "youtubeVideoId": "Crem8PmPDBw",
+      "startSeconds": 293,
+      "endSeconds": 342,
+      "reviewedReplayEndSeconds": 397,
+      "footageReviewed": true
+    },
+    "phases": [
+      {
+        "id": "goal-008-fulham-buildup",
+        "teamInPossessionId": "fulham",
+        "startType": "established_possession",
+        "events": [
+          {
+            "id": "goal-008-event-01",
+            "type": "carry",
+            "actorId": "calvin-bassey",
+            "pitchZone": "fulham_half",
+            "relatedPlayerIds": [
+              "matheus-cunha"
+            ],
+            "observation": "Bassey advances on Fulham's defensive left under pressure from Cunha.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-02",
+            "type": "pass",
+            "actorId": "calvin-bassey",
+            "recipientId": "alex-iwobi",
+            "relatedPlayerIds": [
+              "bryan-mbeumo",
+              "kobbie-mainoo"
+            ],
+            "pitchZone": "fulham_half",
+            "observation": "Bassey passes forward to Iwobi. Mbeumo and Mainoo both try to intercept, but neither cuts out the pass.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-03",
+            "type": "carry",
+            "actorId": "alex-iwobi",
+            "observation": "Iwobi collects near the middle of the pitch and carries forward.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-04",
+            "type": "pass",
+            "actorId": "alex-iwobi",
+            "recipientId": "oscar-bobb",
+            "pitchZone": "fulham_half",
+            "observation": "From the left side of the centre circle on Fulham's side, Iwobi plays forward to Bobb near the edge of the circle in United's half.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-05",
+            "type": "pass",
+            "actorId": "oscar-bobb",
+            "recipientId": "josh-king",
+            "pitchZone": "united_half",
+            "observation": "Bobb moves the ball out to King on Fulham's right, outside the penalty area.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-06",
+            "type": "carry",
+            "actorId": "josh-king",
+            "relatedPlayerIds": [
+              "luke-shaw"
+            ],
+            "pitchZone": "united_penalty_area",
+            "observation": "King dribbles into the box as Shaw closes him down.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-07",
+            "type": "attempted_pass",
+            "actorId": "josh-king",
+            "intendedRecipientId": "gonzalo-garcia",
+            "pitchZone": "united_penalty_area",
+            "outcome": "deflected",
+            "observation": "King tries to find García. The ball deflects back toward Fernandes.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              }
+            ]
+          }
+        ],
+        "evidenceGap": "The touch that deflects King's pass is unidentified."
+      },
+      {
+        "id": "goal-008-united-possession",
+        "teamInPossessionId": "manchester-united",
+        "startType": "possession_change",
+        "events": [
+          {
+            "id": "goal-008-event-08",
+            "type": "possession_change",
+            "actorId": "bruno-fernandes",
+            "fromTeamId": "fulham",
+            "toTeamId": "manchester-united",
+            "pitchZone": "united_penalty_area",
+            "observation": "Fernandes takes possession of the deflected ball.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-09",
+            "type": "pass",
+            "actorId": "bruno-fernandes",
+            "recipientId": "kobbie-mainoo",
+            "pitchZone": "united_penalty_area",
+            "observation": "Fernandes passes back into the middle of his own box. Mainoo receives under little immediate pressure.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-10",
+            "type": "pass",
+            "actorId": "kobbie-mainoo",
+            "recipientId": "matheus-cunha",
+            "pitchZone": "united_penalty_area",
+            "observation": "Mainoo plays forward to Cunha.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "goal-008-fulham-recovery",
+        "teamInPossessionId": "fulham",
+        "startType": "possession_change",
+        "events": [
+          {
+            "id": "goal-008-event-11",
+            "type": "possession_change",
+            "actorId": "calvin-bassey",
+            "relatedPlayerIds": [
+              "matheus-cunha"
+            ],
+            "fromTeamId": "manchester-united",
+            "toTeamId": "fulham",
+            "pitchZone": "united_half",
+            "observation": "Bassey overpowers Cunha and wins the ball from him.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "63′ own-goal entry"
+              },
+              {
+                "sourceId": "fulham-match-report",
+                "locator": "Bassey and Martínez own-goal paragraph"
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-12",
+            "type": "carry",
+            "actorId": "calvin-bassey",
+            "relatedPlayerIds": [
+              "kobbie-mainoo",
+              "diogo-dalot"
+            ],
+            "pitchZone": "united_penalty_area",
+            "observation": "Bassey drives into the left side of the box, with Mainoo and Dalot closing him down.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "63′ own-goal entry"
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-13",
+            "type": "shot",
+            "actorId": "calvin-bassey",
+            "relatedPlayerIds": [
+              "kobbie-mainoo",
+              "diogo-dalot"
+            ],
+            "pitchZone": "united_penalty_area",
+            "outcome": "saved",
+            "xG": {
+              "value": 0.06,
+              "provider": "FotMob",
+              "sourceRefs": [
+                {
+                  "sourceId": "xg-lab-shot-table",
+                  "locator": "Fulham player shot table, Calvin Bassey, 63′ saved shot"
+                }
+              ]
+            },
+            "observation": "Bassey shoots left-footed across goal under pressure from Mainoo and Dalot.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "63′ own-goal entry"
+              },
+              {
+                "sourceId": "fulham-match-report",
+                "locator": "Bassey and Martínez own-goal paragraph"
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-14",
+            "type": "save",
+            "actorId": "senne-lammens",
+            "pitchZone": "united_six_yard_box",
+            "observation": "Lammens parries Bassey's shot to his left, into Martínez's path.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "63′ own-goal entry"
+              },
+              {
+                "sourceId": "fulham-match-report",
+                "locator": "Bassey and Martínez own-goal paragraph"
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-15",
+            "type": "own_goal",
+            "actorId": "lisandro-martinez",
+            "pitchZone": "united_six_yard_box",
+            "outcome": "goal",
+            "observation": "With his left foot planted, Martínez extends his right foot toward the rebound and turns the ball into the right side of his own net.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "63′ own-goal entry"
+              },
+              {
+                "sourceId": "fulham-match-report",
+                "locator": "Bassey and Martínez own-goal paragraph"
+              }
+            ]
+          },
+          {
+            "id": "goal-008-event-16",
+            "type": "attempted_save",
+            "actorId": "senne-lammens",
+            "pitchZone": "united_six_yard_box",
+            "outcome": "missed",
+            "observation": "Lammens slides across after Martínez's touch but cannot stop the ball crossing the line.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 293,
+                "endSeconds": 342
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "interpretations": [
+      {
+        "id": "goal-008-turnover-in-buildup",
+        "assessment": "United briefly regain controlled possession through Fernandes and Mainoo. Bassey's challenge on Cunha wins it back and lets him drive straight into the box against a defence responding to that turnover.",
+        "evidenceIds": [
+          "goal-008-event-08",
+          "goal-008-event-09",
+          "goal-008-event-10",
+          "goal-008-event-11",
+          "goal-008-event-12"
+        ]
+      },
+      {
+        "id": "goal-008-parry-and-own-goal",
+        "assessment": "FotMob values Bassey's shot at 0.06 xG. Lammens saves the low-probability attempt, but the parry reaches Martínez quickly. Martínez's planted left foot leaves him reaching with his right and the touch turns the rebound into his own net.",
+        "evidenceIds": [
+          "goal-008-event-13",
+          "goal-008-event-14",
+          "goal-008-event-15",
+          "goal-008-event-16"
+        ],
+        "evidenceGap": "Martínez's intended direction of clearance is unclear. The 0.06 xG measures Bassey's shot. The own goal has no published shot xG."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "nbc-highlights",
+      "publisher": "NBC Sports",
+      "url": "https://www.youtube.com/watch?v=Crem8PmPDBw"
+    },
+    {
+      "id": "nbc-live",
+      "publisher": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/fulham-vs-manchester-united-live-updates-score-goals-highlights-stats-2026-september-20"
+    },
+    {
+      "id": "fulham-match-report",
+      "publisher": "Fulham",
+      "url": "https://www.premierleague.com/ar/news/4724954/fulham-1-1-manchester-united"
+    },
+    {
+      "id": "xg-lab-shot-table",
+      "publisher": "xG Lab",
+      "url": "https://xglabfootball.com/en/explore/matches/fulham-manchester-united-2026-09-20/"
+    }
+  ]
+}

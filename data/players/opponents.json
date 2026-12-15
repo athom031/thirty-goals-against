@@ -31,6 +31,11 @@
       "id": "sky-manchester-city-lineup",
       "publisher": "Sky Sports",
       "url": "https://www.skysports.com/football/manchester-united-vs-manchester-city/teams/7250158951660979232"
+    },
+    {
+      "id": "sky-fulham-lineup",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/fulham-vs-man-utd/teams/559488"
     }
   ],
   "players": [
@@ -91,7 +96,15 @@
     {
       "id": "alex-iwobi",
       "name": "Alex Iwobi",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 17,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "alexander-isak",
@@ -159,7 +172,15 @@
     {
       "id": "antonee-robinson",
       "name": "Antonee Robinson",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 33,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "antonin-kinsky",
@@ -194,7 +215,15 @@
     {
       "id": "bernd-leno",
       "name": "Bernd Leno",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 1,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "bobby-thomas",
@@ -242,7 +271,15 @@
     {
       "id": "calvin-bassey",
       "name": "Calvin Bassey",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 3,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "caoimhin-kelleher",
@@ -257,7 +294,15 @@
     {
       "id": "cesar-palacios",
       "name": "César Palacios",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 8,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "chuba-akpom",
@@ -352,7 +397,15 @@
     {
       "id": "david-affengruber",
       "name": "David Affengruber",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 22,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "destiny-udogie",
@@ -533,7 +586,15 @@
     {
       "id": "gonzalo-garcia",
       "name": "Gonzalo García",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 7,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "gustavo-hamer",
@@ -584,7 +645,15 @@
     {
       "id": "hugo-larsson",
       "name": "Hugo Larsson",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 15,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "ian-maatsen",
@@ -755,7 +824,15 @@
     {
       "id": "joachim-andersen",
       "name": "Joachim Andersen",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 5,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "joao-gomes",
@@ -816,7 +893,15 @@
     {
       "id": "josh-king",
       "name": "Josh King",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 24,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "josko-gvardiol",
@@ -870,7 +955,15 @@
     {
       "id": "kevin",
       "name": "Kevin",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 11,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "kevin-schade",
@@ -1266,7 +1359,15 @@
     {
       "id": "oscar-bobb",
       "name": "Oscar Bobb",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 14,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "paddy-mcnair",
@@ -1353,7 +1454,15 @@
     {
       "id": "rodrigo-muniz",
       "name": "Rodrigo Muniz",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 9,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "romeo-lavia",
@@ -1404,7 +1513,15 @@
     {
       "id": "sander-berge",
       "name": "Sander Berge",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 16,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "sandro-tonali",
@@ -1455,7 +1572,15 @@
     {
       "id": "shea-charles",
       "name": "Shea Charles",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 19,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "sidiki-cherif",
@@ -1498,7 +1623,15 @@
     {
       "id": "timothy-castagne",
       "name": "Timothy Castagne",
-      "identityMatchId": "2026-09-20-fulham-away"
+      "identityMatchId": "2026-09-20-fulham-away",
+      "appearances": [
+        {
+          "matchId": "2026-09-20-fulham-away",
+          "teamId": "fulham",
+          "shirtNumber": 21,
+          "sourceId": "sky-fulham-lineup"
+        }
+      ]
     },
     {
       "id": "tino-livramento",
