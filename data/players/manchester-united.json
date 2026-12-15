@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "season": "2026-27",
+  "teamId": "manchester-united",
+  "scope": "Published Premier League squad snapshot. Match lineups establish participation in individual fixtures.",
+  "sources": [
+    {
+      "id": "premier-league-squad",
+      "publisher": "Premier League",
+      "url": "https://www.premierleague.com/en/clubs/1/manchester-united/squad"
+    }
+  ],
+  "players": [
+    {
+      "id": "senne-lammens",
+      "name": "Senne Lammens",
+      "listedNationality": "Belgium",
+      "listedPosition": "goalkeeper",
+      "listedSquadNumber": 1,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "diogo-dalot",
+      "name": "Diogo Dalot",
+      "listedNationality": "Portugal",
+      "listedPosition": "defender",
+      "listedSquadNumber": 2,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "noussair-mazraoui",
+      "name": "Noussair Mazraoui",
+      "listedNationality": "Morocco",
+      "listedPosition": "defender",
+      "listedSquadNumber": 3,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "matthijs-de-ligt",
+      "name": "Matthijs de Ligt",
+      "listedNationality": "Netherlands",
+      "listedPosition": "defender",
+      "listedSquadNumber": 4,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "harry-maguire",
+      "name": "Harry Maguire",
+      "listedNationality": "England",
+      "listedPosition": "defender",
+      "listedSquadNumber": 5,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "lisandro-martinez",
+      "name": "Lisandro Martínez",
+      "listedNationality": "Argentina",
+      "listedPosition": "defender",
+      "listedSquadNumber": 6,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "mason-mount",
+      "name": "Mason Mount",
+      "listedNationality": "England",
+      "listedPosition": "midfielder",
+      "listedSquadNumber": 7,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "bruno-fernandes",
+      "name": "Bruno Fernandes",
+      "listedNationality": "Portugal",
+      "listedPosition": "midfielder",
+      "listedSquadNumber": 8,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "marcus-rashford",
+      "name": "Marcus Rashford",
+      "listedNationality": "England",
+      "listedPosition": "forward",
+      "listedSquadNumber": 9,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "matheus-cunha",
+      "name": "Matheus Cunha",
+      "listedNationality": "Brazil",
+      "listedPosition": "forward",
+      "listedSquadNumber": 10,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "joshua-zirkzee",
+      "name": "Joshua Zirkzee",
+      "listedNationality": "Netherlands",
+      "listedPosition": "forward",
+      "listedSquadNumber": 11,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "karl-darlow",
+      "name": "Karl Darlow",
+      "listedNationality": "Wales",
+      "listedPosition": "goalkeeper",
+      "listedSquadNumber": 12,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "patrick-dorgu",
+      "name": "Patrick Dorgu",
+      "listedNationality": "Denmark",
+      "listedPosition": "defender",
+      "listedSquadNumber": 13,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "leny-yoro",
+      "name": "Leny Yoro",
+      "listedNationality": "France",
+      "listedPosition": "defender",
+      "listedSquadNumber": 15,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "amad-diallo",
+      "name": "Amad Diallo",
+      "listedNationality": "Côte d’Ivoire",
+      "listedPosition": "forward",
+      "listedSquadNumber": 16,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "andrey-santos",
+      "name": "Andrey Santos",
+      "listedNationality": "Brazil",
+      "listedPosition": "midfielder",
+      "listedSquadNumber": 17,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "youri-tielemans",
+      "name": "Youri Tielemans",
+      "listedNationality": "Belgium",
+      "listedPosition": "midfielder",
+      "listedSquadNumber": 18,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "bryan-mbeumo",
+      "name": "Bryan Mbeumo",
+      "listedNationality": "Cameroon",
+      "listedPosition": "forward",
+      "listedSquadNumber": 19,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "carlos-baleba",
+      "name": "Carlos Baleba",
+      "listedNationality": "Cameroon",
+      "listedPosition": "midfielder",
+      "listedSquadNumber": 20,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "tom-heaton",
+      "name": "Tom Heaton",
+      "listedNationality": "England",
+      "listedPosition": "goalkeeper",
+      "listedSquadNumber": 22,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "luke-shaw",
+      "name": "Luke Shaw",
+      "listedNationality": "England",
+      "listedPosition": "defender",
+      "listedSquadNumber": 23,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "manuel-ugarte",
+      "name": "Manuel Ugarte",
+      "listedNationality": "Uruguay",
+      "listedPosition": "midfielder",
+      "listedSquadNumber": 25,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "ayden-heaven",
+      "name": "Ayden Heaven",
+      "listedNationality": "England",
+      "listedPosition": "defender",
+      "listedSquadNumber": 26,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "tynan-thompson",
+      "name": "Tynan Thompson",
+      "listedNationality": "England",
+      "listedPosition": "forward",
+      "listedSquadNumber": 27,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "benjamin-sesko",
+      "name": "Benjamin Sesko",
+      "listedNationality": "Slovenia",
+      "listedPosition": "forward",
+      "listedSquadNumber": 30,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "shea-lacey",
+      "name": "Shea Lacey",
+      "listedNationality": "England",
+      "listedPosition": "forward",
+      "listedSquadNumber": 31,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "kobbie-mainoo",
+      "name": "Kobbie Mainoo",
+      "listedNationality": "England",
+      "listedPosition": "midfielder",
+      "listedSquadNumber": 37,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "jack-fletcher",
+      "name": "Jack Fletcher",
+      "listedNationality": "England",
+      "listedPosition": "midfielder",
+      "listedSquadNumber": 38,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "tyler-fletcher",
+      "name": "Tyler Fletcher",
+      "listedNationality": "Scotland",
+      "listedPosition": "midfielder",
+      "listedSquadNumber": 39,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "harry-amass",
+      "name": "Harry Amass",
+      "listedNationality": "England",
+      "listedPosition": "defender",
+      "listedSquadNumber": 41,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "dermot-mee",
+      "name": "Dermot Mee",
+      "listedNationality": "Northern Ireland",
+      "listedPosition": "goalkeeper",
+      "listedSquadNumber": 45,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "jim-thwaites",
+      "name": "Jim Thwaites",
+      "listedNationality": "England",
+      "listedPosition": "midfielder",
+      "listedSquadNumber": 51,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "jaydan-kamason",
+      "name": "Jaydan Kamason",
+      "listedNationality": "England",
+      "listedPosition": "defender",
+      "listedSquadNumber": 56,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "daniel-armer",
+      "name": "Daniel Armer",
+      "listedNationality": "Scotland",
+      "listedPosition": "defender",
+      "listedSquadNumber": 57,
+      "profileSourceId": "premier-league-squad"
+    },
+    {
+      "id": "reece-munro",
+      "name": "Reece Munro",
+      "listedNationality": "Wales",
+      "listedPosition": "defender",
+      "listedSquadNumber": 65,
+      "profileSourceId": "premier-league-squad"
+    }
+  ]
+}
