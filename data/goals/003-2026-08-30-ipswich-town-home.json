@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "goal": {
+    "goalId": "goal-003",
+    "matchId": "2026-08-30-ipswich-town-home",
+    "playType": "open_play",
+    "clip": {
+      "sourceId": "nbc-highlights",
+      "youtubeVideoId": "o5IagQpM_kE",
+      "startSeconds": 158,
+      "endSeconds": 196,
+      "reviewedReplayEndSeconds": 232,
+      "footageReviewed": true
+    },
+    "phases": [
+      {
+        "id": "goal-003-ipswich-possession",
+        "teamInPossessionId": "ipswich-town",
+        "startType": "established_possession",
+        "events": [
+          {
+            "id": "goal-003-event-01",
+            "type": "pass",
+            "actorId": "dara-o-shea",
+            "recipientId": "abdul-fatawu",
+            "pitchZone": "united_half",
+            "observation": "Ipswich are in unchallenged possession. O'Shea receives in the right-central part of United's half and quickly plays the ball wide right to Fatawu.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 158,
+                "endSeconds": 196
+              }
+            ]
+          },
+          {
+            "id": "goal-003-event-02",
+            "type": "dribble",
+            "actorId": "abdul-fatawu",
+            "relatedPlayerIds": [
+              "luke-shaw"
+            ],
+            "pitchZone": "united_half",
+            "observation": "Fatawu pauses as Shaw closes, then knocks the ball through Shaw's legs and accelerates past him down Ipswich's right. Shaw chases.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 158,
+                "endSeconds": 196
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "29′ goal entry"
+              }
+            ]
+          },
+          {
+            "id": "goal-003-event-03",
+            "type": "cross",
+            "actorId": "abdul-fatawu",
+            "recipientId": "leif-davis",
+            "observation": "Fatawu sends the ball across goal from the right. It travels past the middle of the box, where no Ipswich player is waiting, and reaches Davis left of the penalty spot.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 158,
+                "endSeconds": 196
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "29′ goal entry"
+              }
+            ]
+          },
+          {
+            "id": "goal-003-event-04",
+            "type": "attempted_interception",
+            "actorId": "kobbie-mainoo",
+            "pitchZone": "united_penalty_area",
+            "outcome": "missed",
+            "observation": "Mainoo attempts an acrobatic clearance, misses the ball and falls. The cross continues to Davis.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 158,
+                "endSeconds": 196
+              }
+            ]
+          },
+          {
+            "id": "goal-003-event-05",
+            "type": "shot",
+            "actorId": "leif-davis",
+            "pitchZone": "united_penalty_area",
+            "outcome": "goal",
+            "observation": "Davis side-foots the ball first time before it bounces. The shot goes in centrally.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 158,
+                "endSeconds": 196
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "29′ goal entry"
+              }
+            ]
+          },
+          {
+            "id": "goal-003-event-06",
+            "type": "attempted_save",
+            "actorId": "senne-lammens",
+            "pitchZone": "united_penalty_area",
+            "outcome": "touched_in",
+            "observation": "Lammens gets fingertips to Davis's shot, which continues into the goal.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 158,
+                "endSeconds": 232
+              }
+            ]
+          }
+        ],
+        "offBallObservations": [
+          {
+            "id": "goal-003-observation-01",
+            "type": "press",
+            "playerId": "luke-shaw",
+            "relatedPlayerIds": [
+              "abdul-fatawu"
+            ],
+            "observation": "Shaw sprints forward to close Fatawu immediately after the wide pass, then turns and chases him toward goal.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 158,
+                "endSeconds": 232
+              }
+            ]
+          },
+          {
+            "id": "goal-003-observation-02",
+            "type": "marking",
+            "playerId": "diogo-dalot",
+            "observation": "Dalot marks Daizen Maeda near the far post as the cross comes through.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 158,
+                "endSeconds": 232
+              },
+              {
+                "sourceId": "sky-ipswich-lineup",
+                "locator": "Ipswich starting XI, No. 38"
+              }
+            ],
+            "relatedPlayerIds": [
+              "daizen-maeda"
+            ]
+          },
+          {
+            "id": "goal-003-observation-03",
+            "type": "recovery_run",
+            "playerId": "bryan-mbeumo",
+            "relatedPlayerIds": [
+              "leif-davis"
+            ],
+            "observation": "Mbeumo jogs back from an attacking position and does not get close enough to challenge Davis before the shot.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 158,
+                "endSeconds": 232
+              }
+            ]
+          },
+          {
+            "id": "goal-003-observation-04",
+            "type": "positioning",
+            "playerId": "leif-davis",
+            "observation": "Davis is unmarked to the left of the penalty spot as the cross reaches him.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 158,
+                "endSeconds": 232
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "29′ goal entry"
+              }
+            ]
+          },
+          {
+            "id": "goal-003-observation-05",
+            "type": "positioning",
+            "playerId": "senne-lammens",
+            "relatedPlayerIds": [
+              "abdul-fatawu"
+            ],
+            "observation": "As Fatawu comes down Ipswich's right, Lammens is positioned toward his left side of the goal.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 158,
+                "endSeconds": 232
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "interpretations": [
+      {
+        "id": "goal-003-fatawu-change-of-pace",
+        "assessment": "Fatawu's pause lets Shaw commit to closing him. Fatawu changes pace and direction, leaving Shaw to turn and chase while he advances down the right.",
+        "evidenceIds": [
+          "goal-003-event-02",
+          "goal-003-observation-01",
+          "goal-003-event-03"
+        ]
+      },
+      {
+        "id": "goal-003-far-side-space",
+        "assessment": "Dalot is occupied by Maeda at the far post and Mbeumo's recovery does not reach Davis. Once the cross clears Mainoo, Davis has room for a first-time finish while Lammens has to move across from the side Fatawu attacked.",
+        "evidenceIds": [
+          "goal-003-event-04",
+          "goal-003-observation-02",
+          "goal-003-observation-03",
+          "goal-003-observation-04",
+          "goal-003-observation-05",
+          "goal-003-event-05",
+          "goal-003-event-06"
+        ],
+        "evidenceGap": "The sequence leaves United's assigned marking responsibilities unknown."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "nbc-highlights",
+      "publisher": "NBC Sports",
+      "url": "https://www.youtube.com/watch?v=o5IagQpM_kE"
+    },
+    {
+      "id": "nbc-live",
+      "publisher": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/manchester-united-vs-ipswich-town-live-updates-score-goals-highlights-stats-2026-august-30"
+    },
+    {
+      "id": "sky-ipswich-lineup",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-united-vs-ipswich-town/teams/559461"
+    }
+  ]
+}

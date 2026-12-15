@@ -16,18 +16,39 @@
       "id": "sky-hull-lineup",
       "publisher": "Sky Sports",
       "url": "https://www.skysports.com/football/hull-city-vs-manchester-united/teams/559447"
+    },
+    {
+      "id": "sky-ipswich-lineup",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-united-vs-ipswich-town/teams/559461"
     }
   ],
   "players": [
     {
       "id": "abdoul-ouattara",
       "name": "Abdoul Ouattara",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 42,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "abdul-fatawu",
       "name": "Abdul Fatawu",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 7,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "adam-smith",
@@ -207,7 +228,15 @@
     {
       "id": "chuba-akpom",
       "name": "Chuba Akpom",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 29,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "cody-drameh",
@@ -235,7 +264,15 @@
     {
       "id": "daizen-maeda",
       "name": "Daizen Maeda",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 38,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "dan-burn",
@@ -255,12 +292,28 @@
     {
       "id": "dara-o-shea",
       "name": "Dara O'Shea",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 26,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "darnell-furlong",
       "name": "Darnell Furlong",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 2,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "david-affengruber",
@@ -323,7 +376,15 @@
     {
       "id": "emersonn",
       "name": "Emersonn",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 19,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "enzo-fernandez",
@@ -363,7 +424,15 @@
     {
       "id": "exequiel-palacios",
       "name": "Exequiel Palacios",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 25,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "fabio-carvalho",
@@ -453,7 +522,15 @@
     {
       "id": "issa-diop",
       "name": "Issa Diop",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 6,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "jack-grealish",
@@ -468,7 +545,15 @@
     {
       "id": "jacob-greaves",
       "name": "Jacob Greaves",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 24,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "jacob-murphy",
@@ -611,7 +696,15 @@
     {
       "id": "julio-enciso",
       "name": "Julio Enciso",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 10,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "justin-kluivert",
@@ -621,7 +714,15 @@
     {
       "id": "kasey-mcateer",
       "name": "Kasey McAteer",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 20,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "keane-lewis-potter",
@@ -646,7 +747,15 @@
     {
       "id": "kjell-scherpen",
       "name": "Kjell Scherpen",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 37,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "kostas-tzolakis",
@@ -669,7 +778,15 @@
     {
       "id": "leif-davis",
       "name": "Leif Davis",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 3,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "leon-goretzka",
@@ -778,7 +895,15 @@
     {
       "id": "marcelino-nunez",
       "name": "Marcelino Núñez",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 32,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "marco-palestra",
@@ -1087,7 +1212,15 @@
     {
       "id": "sasa-lukic",
       "name": "Saša Lukić",
-      "identityMatchId": "2026-08-30-ipswich-town-home"
+      "identityMatchId": "2026-08-30-ipswich-town-home",
+      "appearances": [
+        {
+          "matchId": "2026-08-30-ipswich-town-home",
+          "teamId": "ipswich-town",
+          "shirtNumber": 23,
+          "sourceId": "sky-ipswich-lineup"
+        }
+      ]
     },
     {
       "id": "savio",

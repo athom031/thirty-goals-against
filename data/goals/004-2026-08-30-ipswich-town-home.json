@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "goal": {
+    "goalId": "goal-004",
+    "matchId": "2026-08-30-ipswich-town-home",
+    "playType": "open_play",
+    "clip": {
+      "sourceId": "nbc-highlights",
+      "youtubeVideoId": "o5IagQpM_kE",
+      "startSeconds": 846,
+      "endSeconds": 868,
+      "reviewedReplayEndSeconds": 885,
+      "footageReviewed": true
+    },
+    "phases": [
+      {
+        "id": "goal-004-united-possession",
+        "teamInPossessionId": "manchester-united",
+        "startType": "established_possession",
+        "events": [
+          {
+            "id": "goal-004-event-01",
+            "type": "pass",
+            "actorId": "noussair-mazraoui",
+            "recipientId": "lisandro-martinez",
+            "pitchZone": "united_half",
+            "observation": "Mazraoui controls the ball on United's defensive left and plays it back to Martínez as McAteer presses him.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 846,
+                "endSeconds": 868
+              },
+              {
+                "sourceId": "sky-ipswich-lineup",
+                "locator": "Ipswich substitutes and shirt numbers"
+              }
+            ]
+          },
+          {
+            "id": "goal-004-event-02",
+            "type": "carry",
+            "actorId": "lisandro-martinez",
+            "pitchZone": "united_half",
+            "observation": "Martínez takes the ball further left, then checks back to evade Enciso, who is closing from behind.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 846,
+                "endSeconds": 885
+              }
+            ]
+          },
+          {
+            "id": "goal-004-event-03",
+            "type": "attempted_dribble",
+            "actorId": "lisandro-martinez",
+            "pitchZone": "united_half",
+            "observation": "Martínez attempts a second checkback to turn left again as Enciso stays close.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 846,
+                "endSeconds": 885
+              }
+            ]
+          }
+        ],
+        "offBallObservations": [
+          {
+            "id": "goal-004-observation-01",
+            "type": "press",
+            "playerId": "julio-enciso",
+            "relatedPlayerIds": [
+              "lisandro-martinez"
+            ],
+            "observation": "Enciso runs to press Martínez as Mazraoui plays the pass back, then closes him from behind.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 846,
+                "endSeconds": 885
+              }
+            ]
+          },
+          {
+            "id": "goal-004-observation-02",
+            "type": "positioning",
+            "playerId": "andrey-santos",
+            "relatedPlayerIds": [
+              "noussair-mazraoui",
+              "lisandro-martinez",
+              "harry-maguire",
+              "leny-yoro"
+            ],
+            "observation": "Santos sits deep near the defensive line as United circulate the ball. Martínez is the closest centre-back to Mazraoui on the left, with Maguire and Yoro to the right.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 846,
+                "endSeconds": 868
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "goal-004-ipswich-possession",
+        "teamInPossessionId": "ipswich-town",
+        "startType": "possession_change",
+        "events": [
+          {
+            "id": "goal-004-event-04",
+            "type": "possession_change",
+            "actorId": "julio-enciso",
+            "relatedPlayerIds": [
+              "lisandro-martinez"
+            ],
+            "fromTeamId": "manchester-united",
+            "toTeamId": "ipswich-town",
+            "pitchZone": "united_half",
+            "observation": "Enciso gets a clean touch on the ball during Martínez's second checkback and takes possession. Martínez's next step carries him left and he has to turn to chase.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 846,
+                "endSeconds": 885
+              },
+              {
+                "sourceId": "guardian-live",
+                "locator": "90+1′ Ipswich goal entry"
+              }
+            ]
+          },
+          {
+            "id": "goal-004-event-05",
+            "type": "carry",
+            "actorId": "julio-enciso",
+            "observation": "Enciso advances down Ipswich's right with Martínez recovering behind him.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 846,
+                "endSeconds": 868
+              }
+            ]
+          },
+          {
+            "id": "goal-004-event-06",
+            "type": "cross",
+            "actorId": "julio-enciso",
+            "recipientId": "chuba-akpom",
+            "observation": "Enciso plays a low ball across goal from Ipswich's right. It eludes the defenders and Lammens and reaches Akpom.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 846,
+                "endSeconds": 868
+              },
+              {
+                "sourceId": "united-match-report",
+                "locator": "Late consolation paragraph"
+              }
+            ]
+          },
+          {
+            "id": "goal-004-event-07",
+            "type": "shot",
+            "actorId": "chuba-akpom",
+            "pitchZone": "united_penalty_area",
+            "outcome": "goal",
+            "observation": "Akpom finishes first time into the empty net from close range.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 846,
+                "endSeconds": 868
+              },
+              {
+                "sourceId": "united-match-report",
+                "locator": "Late consolation paragraph"
+              }
+            ]
+          }
+        ],
+        "offBallObservations": [
+          {
+            "id": "goal-004-observation-03",
+            "type": "recovery_run",
+            "playerId": "youri-tielemans",
+            "observation": "Tielemans tracks Abdoul Ouattara from midfield as Ouattara runs toward the far post on Ipswich's left.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 852,
+                "endSeconds": 858
+              },
+              {
+                "sourceId": "sky-ipswich-lineup",
+                "locator": "Ipswich substitutes, No. 42"
+              }
+            ],
+            "relatedPlayerIds": [
+              "abdoul-ouattara"
+            ]
+          },
+          {
+            "id": "goal-004-observation-04",
+            "type": "cover",
+            "playerId": "harry-maguire",
+            "relatedPlayerIds": [
+              "chuba-akpom",
+              "julio-enciso"
+            ],
+            "observation": "Maguire starts near Akpom and moves toward Enciso's side as Enciso advances.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 846,
+                "endSeconds": 885
+              }
+            ]
+          },
+          {
+            "id": "goal-004-observation-05",
+            "type": "recovery_run",
+            "playerId": "andrey-santos",
+            "relatedPlayerIds": [
+              "julio-enciso",
+              "lisandro-martinez"
+            ],
+            "observation": "Santos drops toward Enciso's side as Martínez continues to chase.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 846,
+                "endSeconds": 885
+              }
+            ]
+          },
+          {
+            "id": "goal-004-observation-06",
+            "type": "separation",
+            "playerId": "chuba-akpom",
+            "relatedPlayerIds": [
+              "harry-maguire",
+              "julio-enciso"
+            ],
+            "observation": "Akpom takes a short step back before Enciso releases the ball and is free to meet the cross.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 846,
+                "endSeconds": 885
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "interpretations": [
+      {
+        "id": "goal-004-turnover-and-recovery",
+        "assessment": "Enciso stays close after Martínez's first checkback and wins the ball on the second. Martínez's momentum takes him away from the ball, delaying his recovery pressure.",
+        "evidenceIds": [
+          "goal-004-observation-01",
+          "goal-004-event-02",
+          "goal-004-event-03",
+          "goal-004-event-04",
+          "goal-004-event-05"
+        ]
+      },
+      {
+        "id": "goal-004-cover-and-finish",
+        "assessment": "Maguire and Santos move toward Enciso's side while Martínez recovers. Akpom steps back and stays available in the space Maguire has left, so the low cross gives him a close-range finish.",
+        "evidenceIds": [
+          "goal-004-observation-04",
+          "goal-004-observation-05",
+          "goal-004-observation-06",
+          "goal-004-event-06",
+          "goal-004-event-07"
+        ],
+        "evidenceGap": "The footage review leaves the defenders' assigned responsibilities unknown."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "nbc-highlights",
+      "publisher": "NBC Sports",
+      "url": "https://www.youtube.com/watch?v=o5IagQpM_kE"
+    },
+    {
+      "id": "guardian-live",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/football/live/2026/aug/30/manchester-united-v-ipswich-town-premier-league-live"
+    },
+    {
+      "id": "united-match-report",
+      "publisher": "Manchester United",
+      "url": "https://www.manutd.com/en/news/united-5-ipswich-2-30-august-2026"
+    },
+    {
+      "id": "sky-ipswich-lineup",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-united-vs-ipswich-town/teams/559461"
+    }
+  ]
+}
