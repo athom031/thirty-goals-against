@@ -26,6 +26,11 @@
       "id": "sky-everton-lineup",
       "publisher": "Sky Sports",
       "url": "https://www.skysports.com/football/everton-vs-manchester-united/teams/5908556440869709232"
+    },
+    {
+      "id": "sky-manchester-city-lineup",
+      "publisher": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-united-vs-manchester-city/teams/7250158951660979232"
     }
   ],
   "players": [
@@ -136,7 +141,15 @@
     {
       "id": "antoine-semenyo",
       "name": "Antoine Semenyo",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 42,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "anton-stach",
@@ -392,7 +405,15 @@
     {
       "id": "elliott-anderson",
       "name": "Elliott Anderson",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 5,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "emersonn",
@@ -410,7 +431,15 @@
     {
       "id": "enzo-fernandez",
       "name": "Enzo Fernández",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 17,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "ephron-mason-clark",
@@ -420,7 +449,15 @@
     {
       "id": "erling-haaland",
       "name": "Erling Haaland",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 9,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "estevao",
@@ -483,7 +520,15 @@
     {
       "id": "gianluigi-donnarumma",
       "name": "Gianluigi Donnarumma",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 1,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "gonzalo-garcia",
@@ -554,7 +599,15 @@
     {
       "id": "iliman-n-diaye",
       "name": "Iliman N'Diaye",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 7,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "issa-diop",
@@ -768,7 +821,15 @@
     {
       "id": "josko-gvardiol",
       "name": "Joško Gvardiol",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 24,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "julio-enciso",
@@ -975,7 +1036,15 @@
     {
       "id": "marc-guehi",
       "name": "Marc Guéhi",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 6,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "marcelino-nunez",
@@ -1013,7 +1082,15 @@
     {
       "id": "matheus-nunes",
       "name": "Matheus Nunes",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 27,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "mathias-jensen",
@@ -1135,7 +1212,15 @@
     {
       "id": "nico-o-reilly",
       "name": "Nico O'Reilly",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 33,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "nicolas-jackson",
@@ -1214,7 +1299,15 @@
     {
       "id": "phil-foden",
       "name": "Phil Foden",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 47,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "rayan",
@@ -1224,7 +1317,15 @@
     {
       "id": "rayan-cherki",
       "name": "Rayan Cherki",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 10,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "regan-slater",
@@ -1272,7 +1373,15 @@
     {
       "id": "ruben-dias",
       "name": "Rúben Dias",
-      "identityMatchId": "2026-09-13-manchester-city-home"
+      "identityMatchId": "2026-09-13-manchester-city-home",
+      "appearances": [
+        {
+          "matchId": "2026-09-13-manchester-city-home",
+          "teamId": "manchester-city",
+          "shirtNumber": 3,
+          "sourceId": "sky-manchester-city-lineup"
+        }
+      ]
     },
     {
       "id": "ryan-christie",

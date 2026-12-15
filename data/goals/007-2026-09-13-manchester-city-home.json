@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "goal": {
+    "goalId": "goal-007",
+    "matchId": "2026-09-13-manchester-city-home",
+    "playType": "open_play",
+    "clip": {
+      "sourceId": "nbc-highlights",
+      "youtubeVideoId": "AIBC0fJMgLA",
+      "startSeconds": 322,
+      "endSeconds": 362,
+      "reviewedReplayEndSeconds": 472,
+      "footageReviewed": true
+    },
+    "phases": [
+      {
+        "id": "goal-007-city-possession",
+        "teamInPossessionId": "manchester-city",
+        "startType": "established_possession",
+        "events": [
+          {
+            "id": "goal-007-event-01",
+            "type": "pass",
+            "actorId": "gianluigi-donnarumma",
+            "recipientId": "erling-haaland",
+            "pitchZone": "manchester_city_half",
+            "observation": "Donnarumma plays long from near City's goal to Haaland in United's half, just beyond the centre circle.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 362
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "Initial offside and Haaland goal entries"
+              }
+            ]
+          },
+          {
+            "id": "goal-007-event-02",
+            "type": "flick",
+            "actorId": "erling-haaland",
+            "pitchZone": "united_half",
+            "relatedPlayerIds": [
+              "lisandro-martinez"
+            ],
+            "observation": "With Martínez close to him, Haaland flicks the long ball forward with his heel.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 362
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "Initial offside and Haaland goal entries"
+              }
+            ]
+          },
+          {
+            "id": "goal-007-event-03",
+            "type": "attempted_pass",
+            "actorId": "patrick-dorgu",
+            "pitchZone": "united_half",
+            "observation": "Dorgu heads the loose ball forward in the area of Maguire and Martínez. The intended recipient is unclear.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 362
+              }
+            ]
+          },
+          {
+            "id": "goal-007-event-04",
+            "type": "recovery",
+            "actorId": "iliman-n-diaye",
+            "pitchZone": "united_half",
+            "relatedPlayerIds": [
+              "patrick-dorgu",
+              "harry-maguire"
+            ],
+            "observation": "Ndiaye, between Dorgu and Maguire, gets to the loose ball first. United never establish controlled possession in the contest.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 362
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "Initial offside and Haaland goal entries"
+              }
+            ]
+          },
+          {
+            "id": "goal-007-event-05",
+            "type": "pass",
+            "actorId": "iliman-n-diaye",
+            "recipientId": "antoine-semenyo",
+            "pitchZone": "united_half",
+            "observation": "Ndiaye quickly plays out to Semenyo on City's left.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 362
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "Initial offside and Haaland goal entries"
+              }
+            ]
+          },
+          {
+            "id": "goal-007-event-06",
+            "type": "pass",
+            "actorId": "antoine-semenyo",
+            "recipientId": "josko-gvardiol",
+            "relatedPlayerIds": [
+              "patrick-dorgu"
+            ],
+            "observation": "Semenyo holds the ball under pressure from Dorgu, then releases Gvardiol on the overlap.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 362
+              }
+            ]
+          },
+          {
+            "id": "goal-007-event-07",
+            "type": "carry",
+            "actorId": "josko-gvardiol",
+            "pitchZone": "united_penalty_area",
+            "relatedPlayerIds": [
+              "patrick-dorgu",
+              "diogo-dalot"
+            ],
+            "observation": "Gvardiol takes the ball into the left side of the box with Dorgu closing and Dalot behind him.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 362
+              }
+            ]
+          },
+          {
+            "id": "goal-007-event-08",
+            "type": "cross",
+            "actorId": "josko-gvardiol",
+            "pitchZone": "united_penalty_area",
+            "observation": "Gvardiol crosses from City's left toward the far post.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 362
+              },
+              {
+                "sourceId": "city-match-report",
+                "locator": "The game in brief, Haaland's winning goal"
+              },
+              {
+                "sourceId": "guardian-pro-ref",
+                "locator": "Description of the cross and deflection"
+              }
+            ]
+          },
+          {
+            "id": "goal-007-event-09",
+            "type": "deflection",
+            "actorId": "patrick-dorgu",
+            "pitchZone": "united_penalty_area",
+            "observation": "Dorgu sticks out a foot and deflects Gvardiol's cross across the box.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 362
+              },
+              {
+                "sourceId": "guardian-pro-ref",
+                "locator": "Description of the cross and deflection"
+              }
+            ]
+          },
+          {
+            "id": "goal-007-event-10",
+            "type": "attempted_header",
+            "actorId": "enzo-fernandez",
+            "pitchZone": "united_six_yard_box",
+            "outcome": "missed",
+            "observation": "Fernández dives toward the cross from an offside position and misses the ball. The cross continues to Haaland.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 362
+              },
+              {
+                "sourceId": "nbc-live",
+                "locator": "Initial offside and Haaland goal entries"
+              },
+              {
+                "sourceId": "pl-var-review",
+                "locator": "Why was Fernandez offside? and VAR was too focused on Haaland offside"
+              },
+              {
+                "sourceId": "guardian-pro-ref",
+                "locator": "Description of the cross and deflection"
+              }
+            ]
+          },
+          {
+            "id": "goal-007-event-11",
+            "type": "shot",
+            "actorId": "erling-haaland",
+            "pitchZone": "united_six_yard_box",
+            "outcome": "goal",
+            "xG": {
+              "value": 0.44,
+              "provider": "FotMob",
+              "sourceRefs": [
+                {
+                  "sourceId": "xg-lab-shot-table",
+                  "locator": "Player shot table, Erling Haaland, 60′ goal"
+                }
+              ]
+            },
+            "observation": "Haaland is free to the right of the goalmouth at the far post and side-foots the deflected cross in first time.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 362
+              },
+              {
+                "sourceId": "city-match-report",
+                "locator": "The game in brief, Haaland's winning goal"
+              },
+              {
+                "sourceId": "guardian-pro-ref",
+                "locator": "Description of the cross and deflection"
+              }
+            ]
+          }
+        ],
+        "offBallObservations": [
+          {
+            "id": "goal-007-observation-01",
+            "type": "press",
+            "playerId": "bruno-fernandes",
+            "relatedPlayerIds": [
+              "gianluigi-donnarumma"
+            ],
+            "observation": "Fernandes is the United player pressing Donnarumma when he kicks. City have a defender available on either side.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 472
+              }
+            ]
+          },
+          {
+            "id": "goal-007-observation-02",
+            "type": "marking",
+            "playerId": "lisandro-martinez",
+            "relatedPlayerIds": [
+              "erling-haaland"
+            ],
+            "observation": "Martínez is close to Haaland as the long delivery arrives. Dorgu and Maguire are deeper when Haaland flicks it on.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 472
+              }
+            ]
+          },
+          {
+            "id": "goal-007-observation-03",
+            "type": "overlap",
+            "playerId": "josko-gvardiol",
+            "relatedPlayerIds": [
+              "antoine-semenyo"
+            ],
+            "observation": "Gvardiol overlaps on the left while Semenyo holds the ball under pressure.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 472
+              }
+            ]
+          },
+          {
+            "id": "goal-007-observation-04",
+            "type": "positioning",
+            "playerId": "erling-haaland",
+            "relatedPlayerIds": [
+              "enzo-fernandez",
+              "lisandro-martinez"
+            ],
+            "observation": "Haaland is free at the far post as Fernández dives toward the cross in front of Martínez.",
+            "sourceRefs": [
+              {
+                "sourceId": "nbc-highlights",
+                "startSeconds": 322,
+                "endSeconds": 472
+              },
+              {
+                "sourceId": "pl-var-review",
+                "locator": "Why was Fernandez offside? and VAR was too focused on Haaland offside"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "officiating": {
+      "initialDecision": "offside",
+      "finalDecision": "goal_awarded_after_var",
+      "observation": "The assistant flags Haaland offside. VAR finds Haaland onside and that Fernández, who was offside, made no contact with the cross. The goal is awarded.",
+      "postMatchAssessment": "Pro Ref subsequently acknowledged that awarding the goal was an error. Howard Webb explained that Fernández's attempt to play the ball affected Martínez and probably Lammens, so the officials should have penalised Fernández for interfering with an opponent.",
+      "sourceRefs": [
+        {
+          "sourceId": "nbc-highlights",
+          "startSeconds": 345,
+          "endSeconds": 415
+        },
+        {
+          "sourceId": "nbc-live",
+          "locator": "Initial offside and Haaland goal entries"
+        },
+        {
+          "sourceId": "pl-var-review",
+          "locator": "Why was Fernandez offside? and VAR was too focused on Haaland offside"
+        },
+        {
+          "sourceId": "guardian-pro-ref",
+          "locator": "Description of the cross and deflection"
+        }
+      ]
+    },
+    "interpretations": [
+      {
+        "id": "goal-007-contested-ball",
+        "assessment": "Donnarumma's long delivery and Haaland's flick put United's deeper defenders into a loose-ball contest. Dorgu's header does not establish United possession and Ndiaye gets there first, allowing City to attack down the left.",
+        "evidenceIds": [
+          "goal-007-event-01",
+          "goal-007-event-02",
+          "goal-007-event-03",
+          "goal-007-event-04",
+          "goal-007-event-05",
+          "goal-007-observation-02"
+        ]
+      },
+      {
+        "id": "goal-007-far-post-space",
+        "assessment": "Gvardiol's overlap gives City a way into the box. Dorgu's deflection sends the cross across goal, where Fernández's attempt draws Martínez's attention and Haaland is free at the far post.",
+        "evidenceIds": [
+          "goal-007-observation-03",
+          "goal-007-event-07",
+          "goal-007-event-09",
+          "goal-007-event-10",
+          "goal-007-observation-04",
+          "goal-007-event-11"
+        ],
+        "evidenceGap": "United's assigned marking responsibilities are unknown."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "nbc-highlights",
+      "publisher": "NBC Sports",
+      "url": "https://www.youtube.com/watch?v=AIBC0fJMgLA"
+    },
+    {
+      "id": "nbc-live",
+      "publisher": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/live/manchester-united-vs-man-city-live-updates-score-goals-highlights-stats-2026-september-13"
+    },
+    {
+      "id": "city-match-report",
+      "publisher": "Manchester City",
+      "url": "https://www.mancity.com/news/mens/manchester-united-premier-league-september-2026-199th-manchester-derby-report-63924900"
+    },
+    {
+      "id": "guardian-pro-ref",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/sep/13/michael-carrick-var-erling-haaland-manchester-derby"
+    },
+    {
+      "id": "pl-var-review",
+      "publisher": "Premier League",
+      "url": "https://www.premierleague.com/en/news/4719706/match-officials-micd-up-webb-on-haaland-goal-in-manchester-derby"
+    },
+    {
+      "id": "xg-lab-shot-table",
+      "publisher": "xG Lab",
+      "url": "https://xglabfootball.com/en/explore/matches/manchester-united-manchester-city-2026-09-13/"
+    }
+  ]
+}
